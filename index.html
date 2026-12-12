@@ -15,109 +15,111 @@
     <style>
         /* ================== 1.- ESTILOS GENERALES ================== */
         * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; -webkit-tap-highlight-color: transparent; }
-        body { margin: 0; padding: 0; background-color: #f0f4f8; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        body { margin: 0; padding: 15px; background-color: #f0f4f8; color: #333; display: flex; flex-direction: column; min-height: 100vh; font-size: 16px; }
         .oculto { display: none !important; }
-        .contenedor { max-width: 900px; margin: 15px auto; background: #fff; padding: 20px; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.06); width: 95%; position: relative; }
+        .contenedor { max-width: 1400px; margin: 10px auto; background: #fff; padding: 28px 32px; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.06); width: 98%; position: relative; }
         
-        h1, h2, h3 { color: #0caeb9; text-align: center; margin-top: 0; }
-        label { display: block; margin-top: 12px; font-weight: 600; color: #495057; font-size: 0.92em; }
+        h1 { color: #0caeb9; text-align: center; margin-top: 0; font-size: 2.1em; }
+        h2 { color: #0caeb9; text-align: center; margin-top: 0; font-size: 1.75em; }
+        h3 { color: #0caeb9; text-align: center; margin-top: 0; font-size: 1.35em; }
+        label { display: block; margin-top: 14px; font-weight: 600; color: #495057; font-size: 1em; }
         input[type="text"], input[type="number"], input[type="password"], input[type="date"], input[type="month"], select, textarea { 
-            width: 100%; padding: 12px; margin-top: 5px; border: 1.5px solid #dee2e6; border-radius: 10px; font-size: 16px; 
+            width: 100%; padding: 14px 16px; margin-top: 6px; border: 1.5px solid #dee2e6; border-radius: 12px; font-size: 17px; 
             background-color: #f8f9fa; transition: border-color 0.2s, box-shadow 0.2s; color: #212529;
         }
         input:focus, select:focus, textarea:focus { border-color: #0caeb9; outline: none; background-color: #fff; box-shadow: 0 0 0 3px rgba(12, 174, 185, 0.15); }
         
         /* ================== 2.- BOTONES ================== */
-        .btn { display: block; width: 100%; padding: 14px; margin-top: 15px; border: none; border-radius: 12px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; transition: transform 0.1s, opacity 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.08); }
+        .btn { display: block; width: 100%; padding: 16px; margin-top: 16px; border: none; border-radius: 12px; font-size: 17px; font-weight: bold; cursor: pointer; text-align: center; transition: transform 0.1s, opacity 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.08); }
         .btn:active { transform: scale(0.98); }
         .btn-guardar { background: linear-gradient(135deg, #198754, #146c43); color: white; }
         .btn-guardar-azul { background: linear-gradient(135deg, #0caeb9, #098e97); color: white; }
         .btn-guardar-morado { background: linear-gradient(135deg, #6f42c1, #59359a); color: white; }
-        .btn-cancelar { background: #6c757d; color: white; margin-top: 10px; }
-        .btn-agregar { background: #0caeb9; color: white; margin-top: 10px; padding: 10px 15px; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 15px; }
-        .btn-eliminar-item { background: #ffe3e3; color: #dc3545; border: none; border-radius: 6px; padding: 4px 8px; cursor: pointer; font-weight: bold; font-size: 12px; margin-left: 8px; }
-        .btn-exp-action { background: #e0f7fa; color: #0caeb9; border: 1px solid #0caeb9; padding: 6px 12px; border-radius: 8px; font-size: 0.85em; font-weight: bold; cursor: pointer; }
-        .btn-borrar-historial { background: #ffe3e3; color: #dc3545; border: 1px solid #ffc9c9; padding: 6px 12px; border-radius: 8px; font-size: 0.85em; font-weight: bold; cursor: pointer; }
-        .btn-cant { background: #e9ecef; border: 1.5px solid #dee2e6; border-radius: 10px; font-size: 1.3em; font-weight: bold; color: #0caeb9; width: 42px; height: 46px; margin-top: 5px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; flex-shrink: 0; }
+        .btn-cancelar { background: #6c757d; color: white; margin-top: 12px; }
+        .btn-agregar { background: #0caeb9; color: white; margin-top: 10px; padding: 13px 18px; border: none; border-radius: 12px; font-weight: bold; cursor: pointer; font-size: 16px; }
+        .btn-eliminar-item { background: #ffe3e3; color: #dc3545; border: none; border-radius: 8px; padding: 6px 10px; cursor: pointer; font-weight: bold; font-size: 14px; margin-left: 8px; }
+        .btn-exp-action { background: #e0f7fa; color: #0caeb9; border: 1px solid #0caeb9; padding: 8px 14px; border-radius: 10px; font-size: 0.95em; font-weight: bold; cursor: pointer; }
+        .btn-borrar-historial { background: #ffe3e3; color: #dc3545; border: 1px solid #ffc9c9; padding: 8px 14px; border-radius: 10px; font-size: 0.95em; font-weight: bold; cursor: pointer; }
+        .btn-cant { background: #e9ecef; border: 1.5px solid #dee2e6; border-radius: 12px; font-size: 1.4em; font-weight: bold; color: #0caeb9; width: 48px; height: 52px; margin-top: 6px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; flex-shrink: 0; }
         .btn-cant:active { background: #dee2e6; }
 
         /* ================== 3.- LOGIN Y TECLADO PIN ================== */
-        .login-box { max-width: 380px; margin: 40px auto; text-align: center; }
-        #input-pin { text-align: center; font-size: 28px; letter-spacing: 10px; font-weight: bold; background: #fff; border: 2px solid #0caeb9; color: #0caeb9; margin-bottom: 20px; border-radius: 14px; }
-        .teclado-numerico { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 300px; margin: 0 auto; }
-        .btn-num { background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 14px; padding: 18px; font-size: 24px; font-weight: bold; color: #212529; cursor: pointer; box-shadow: 0 3px 0 #dee2e6; transition: all 0.1s; }
+        .login-box { max-width: 440px; margin: 40px auto; text-align: center; }
+        #input-pin { text-align: center; font-size: 32px; letter-spacing: 12px; font-weight: bold; background: #fff; border: 2px solid #0caeb9; color: #0caeb9; margin-bottom: 24px; border-radius: 16px; padding: 16px; }
+        .teclado-numerico { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 340px; margin: 0 auto; }
+        .btn-num { background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 16px; padding: 20px; font-size: 26px; font-weight: bold; color: #212529; cursor: pointer; box-shadow: 0 3px 0 #dee2e6; transition: all 0.1s; }
         .btn-num:active { transform: translateY(3px); box-shadow: none; background: #e9ecef; }
-        .btn-limpiar { background: #fff3cd; color: #856404; border-color: #ffeeba; box-shadow: 0 3px 0 #ffeeba; font-size: 16px; }
+        .btn-limpiar { background: #fff3cd; color: #856404; border-color: #ffeeba; box-shadow: 0 3px 0 #ffeeba; font-size: 18px; }
         
         /* ================== 4.- MENU PRINCIPAL ================== */
-        .header-menu { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e9ecef; padding-bottom: 15px; margin-bottom: 20px; flex-wrap: wrap; gap: 10px; }
-        .menu-seccion-titulo { font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; color: #6c757d; margin: 20px 0 10px 0; font-weight: bold; border-bottom: 1px solid #e9ecef; padding-bottom: 5px; }
-        .grid-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-        .btn-menu { background: #fff; border: 1.5px solid #e9ecef; border-radius: 14px; padding: 18px 10px; text-align: center; font-weight: bold; color: #212529; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.03); transition: all 0.2s; font-size: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+        .header-menu { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e9ecef; padding-bottom: 18px; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+        .menu-seccion-titulo { font-size: 0.95em; text-transform: uppercase; letter-spacing: 1px; color: #6c757d; margin: 24px 0 14px 0; font-weight: bold; border-bottom: 1px solid #e9ecef; padding-bottom: 6px; }
+        .grid-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+        .btn-menu { background: #fff; border: 1.5px solid #e9ecef; border-radius: 16px; padding: 24px 14px; text-align: center; font-weight: bold; color: #212529; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.03); transition: all 0.2s; font-size: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
         .btn-menu:hover { border-color: #0caeb9; transform: translateY(-2px); box-shadow: 0 6px 15px rgba(12, 174, 185, 0.12); color: #0caeb9; }
-        .btn-menu-icono { font-size: 28px; }
+        .btn-menu-icono { font-size: 36px; }
         .btn-menu-cotizacion { border-color: #d0bfff; background: #f8f5ff; color: #59359a; }
         .btn-menu-cotizacion:hover { border-color: #6f42c1; color: #6f42c1; box-shadow: 0 6px 15px rgba(111, 66, 193, 0.15); }
 
         /* ================== 5.- AUTOCOMPLETADO Y CARRITOS ================== */
         .autocomplete-container { position: relative; width: 100%; }
-        .autocomplete-dropdown { position: absolute; top: 100%; left: 0; right: 0; background: #fff; border: 1.5px solid #0caeb9; border-top: none; border-radius: 0 0 12px 12px; max-height: 280px; overflow-y: auto; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
-        .sugerencia-item { padding: 12px 15px; border-bottom: 1px solid #f1f3f5; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .autocomplete-dropdown { position: absolute; top: 100%; left: 0; right: 0; background: #fff; border: 1.5px solid #0caeb9; border-top: none; border-radius: 0 0 14px 14px; max-height: 320px; overflow-y: auto; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+        .sugerencia-item { padding: 14px 16px; border-bottom: 1px solid #f1f3f5; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 16px; }
         .sugerencia-item:hover { background-color: #e0f7fa; }
-        .sugerencia-icon { margin-right: 8px; font-size: 1.1em; }
+        .sugerencia-icon { margin-right: 10px; font-size: 1.2em; }
         
-        .fila-flex { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
-        .col-flex-1 { flex: 1; min-width: 120px; }
-        .col-flex-2 { flex: 2; min-width: 180px; }
+        .fila-flex { display: flex; gap: 14px; align-items: flex-end; flex-wrap: wrap; }
+        .col-flex-1 { flex: 1; min-width: 150px; }
+        .col-flex-2 { flex: 2; min-width: 240px; }
         
-        .carrito-box { background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 12px; padding: 12px; margin-top: 15px; max-height: 250px; overflow-y: auto; }
-        .item-carrito { display: flex; justify-content: space-between; align-items: center; padding: 8px; border-bottom: 1px dashed #ced4da; background: #fff; border-radius: 8px; margin-bottom: 6px; font-size: 0.9em; border-left: 3px solid #198754; }
-        .panel-total { background: #e0f7fa; border: 1.5px solid #0caeb9; border-radius: 12px; padding: 15px; margin-top: 15px; text-align: right; }
-        .panel-total-morado { background: #f8f5ff; border: 1.5px solid #6f42c1; border-radius: 12px; padding: 15px; margin-top: 15px; text-align: right; }
+        .carrito-box { background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 14px; padding: 14px; margin-top: 18px; max-height: 300px; overflow-y: auto; }
+        .item-carrito { display: flex; justify-content: space-between; align-items: center; padding: 12px; border-bottom: 1px dashed #ced4da; background: #fff; border-radius: 10px; margin-bottom: 8px; font-size: 1em; border-left: 4px solid #198754; }
+        .panel-total { background: #e0f7fa; border: 1.5px solid #0caeb9; border-radius: 14px; padding: 18px; margin-top: 18px; text-align: right; }
+        .panel-total-morado { background: #f8f5ff; border: 1.5px solid #6f42c1; border-radius: 14px; padding: 18px; margin-top: 18px; text-align: right; }
         
         /* ================== 6.- TARJETAS E HISTORIALES ================== */
-        .tarjeta-info { background: #fff; border: 1px solid #e9ecef; border-radius: 12px; padding: 15px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.1s, box-shadow 0.1s; }
+        .tarjeta-info { background: #fff; border: 1px solid #e9ecef; border-radius: 14px; padding: 18px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.1s, box-shadow 0.1s; font-size: 1em; }
         .tarjeta-info-click:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(12, 174, 185, 0.15); border-color: #0caeb9; }
-        .stock-ok { border-left: 5px solid #198754; }
-        .stock-alerta { border-left: 5px solid #dc3545; background: #fff8f8; }
+        .stock-ok { border-left: 6px solid #198754; }
+        .stock-alerta { border-left: 6px solid #dc3545; background: #fff8f8; }
         
-        .tarjeta-expediente { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 15px; margin-bottom: 12px; border-left: 5px solid #0caeb9; }
+        .tarjeta-expediente { background: #fff; border: 1px solid #dee2e6; border-radius: 14px; padding: 18px; margin-bottom: 14px; border-left: 6px solid #0caeb9; }
         .tarjeta-expediente.venta { border-left-color: #198754; }
         .tarjeta-expediente.alta { border-left-color: #198754; }
         .tarjeta-expediente.merma { border-left-color: #dc3545; }
         .tarjeta-expediente.edicion { border-left-color: #fd7e14; }
-        .exp-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f1f3f5; padding-bottom: 8px; margin-bottom: 8px; flex-wrap: wrap; gap: 5px; }
-        .exp-title { font-weight: bold; font-size: 1.05em; color: #212529; }
-        .exp-date { font-size: 0.8em; color: #6c757d; }
-        .exp-meta { font-size: 0.85em; color: #495057; margin-bottom: 8px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px; }
-        .exp-content { background: #f8f9fa; padding: 10px; border-radius: 8px; font-size: 0.9em; margin-bottom: 10px; }
-        .exp-footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.85em; color: #6c757d; flex-wrap: wrap; gap: 8px; }
+        .exp-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f1f3f5; padding-bottom: 10px; margin-bottom: 10px; flex-wrap: wrap; gap: 6px; }
+        .exp-title { font-weight: bold; font-size: 1.1em; color: #212529; }
+        .exp-date { font-size: 0.9em; color: #6c757d; }
+        .exp-meta { font-size: 0.92em; color: #495057; margin-bottom: 10px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+        .exp-content { background: #f8f9fa; padding: 12px; border-radius: 10px; font-size: 0.95em; margin-bottom: 10px; }
+        .exp-footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.9em; color: #6c757d; flex-wrap: wrap; gap: 10px; }
         
-        .badge-tipo { padding: 3px 8px; border-radius: 6px; font-size: 0.8em; font-weight: bold; margin-right: 5px; }
+        .badge-tipo { padding: 4px 10px; border-radius: 8px; font-size: 0.85em; font-weight: bold; margin-right: 6px; }
         .badge-alta { background: #d1e7dd; color: #0f5132; }
         .badge-merma { background: #f8d7da; color: #842029; }
         .badge-edicion { background: #ffe5d0; color: #984c0c; }
         
-        .filtros-container { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 15px; align-items: center; }
-        .btn-filtro { background: #f8f9fa; border: 1px solid #dee2e6; padding: 8px 14px; border-radius: 20px; font-size: 0.85em; font-weight: bold; color: #495057; cursor: pointer; }
+        .filtros-container { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
+        .btn-filtro { background: #f8f9fa; border: 1px solid #dee2e6; padding: 10px 16px; border-radius: 22px; font-size: 0.95em; font-weight: bold; color: #495057; cursor: pointer; }
         .btn-filtro.activo { background: #0caeb9; color: #fff; border-color: #0caeb9; }
         
         /* ================== 7.- FIRMAS, MODALES Y TOAST ================== */
-        .caja-firma { border: 2px dashed #0caeb9; border-radius: 12px; background: #f8f9fa; text-align: center; padding: 10px; margin-top: 10px; }
-        canvas { background: #fff; border: 1px solid #dee2e6; border-radius: 8px; touch-action: none; width: 100%; height: 160px; cursor: crosshair; }
+        .caja-firma { border: 2px dashed #0caeb9; border-radius: 14px; background: #f8f9fa; text-align: center; padding: 14px; margin-top: 14px; }
+        canvas { background: #fff; border: 1px solid #dee2e6; border-radius: 10px; touch-action: none; width: 100%; height: 180px; cursor: crosshair; }
         
-        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 2000; display: flex; justify-content: center; align-items: center; padding: 15px; backdrop-filter: blur(2px); }
-        .modal-card { background: #fff; border-radius: 16px; width: 100%; max-width: 700px; max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.25); }
-        .modal-header { padding: 15px 20px; background: #0caeb9; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center; font-size: 1.1em; }
-        .modal-body { padding: 20px; overflow-y: auto; flex: 1; background: #f0f4f8; }
-        .modal-footer { padding: 15px 20px; background: #fff; border-top: 1px solid #dee2e6; }
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 2000; display: flex; justify-content: center; align-items: center; padding: 20px; backdrop-filter: blur(2px); }
+        .modal-card { background: #fff; border-radius: 18px; width: 100%; max-width: 820px; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.25); }
+        .modal-header { padding: 18px 24px; background: #0caeb9; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center; font-size: 1.2em; }
+        .modal-body { padding: 24px; overflow-y: auto; flex: 1; background: #f0f4f8; }
+        .modal-footer { padding: 18px 24px; background: #fff; border-top: 1px solid #dee2e6; }
         
-        #toast-notificacion { position: fixed; bottom: -100px; left: 50%; transform: translateX(-50%); background: #dc3545; color: #fff; padding: 14px 24px; border-radius: 30px; font-weight: bold; box-shadow: 0 8px 20px rgba(220,53,69,0.35); z-index: 3000; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); font-size: 0.95em; text-align: center; width: max-content; max-width: 90%; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+        #toast-notificacion { position: fixed; bottom: -100px; left: 50%; transform: translateX(-50%); background: #dc3545; color: #fff; padding: 16px 26px; border-radius: 30px; font-weight: bold; box-shadow: 0 8px 20px rgba(220,53,69,0.35); z-index: 3000; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); font-size: 1em; text-align: center; width: max-content; max-width: 90%; cursor: pointer; display: flex; align-items: center; gap: 12px; }
         #toast-notificacion.toast-active { bottom: 25px; }
-        .btn-cerrar-toast { background: rgba(255,255,255,0.25); border: none; color: #fff; border-radius: 50%; width: 24px; height: 24px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+        .btn-cerrar-toast { background: rgba(255,255,255,0.25); border: none; color: #fff; border-radius: 50%; width: 26px; height: 26px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 14px; }
         
-        .fab-volver { position: fixed; bottom: 20px; right: 20px; background: #212529; color: #fff; border: none; border-radius: 50px; padding: 12px 20px; font-weight: bold; box-shadow: 0 6px 15px rgba(0,0,0,0.25); cursor: pointer; z-index: 1500; font-size: 14px; }
-        .fab-fullscreen { position: fixed; top: 12px; right: 12px; background: rgba(33, 37, 41, 0.75); color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: bold; cursor: pointer; z-index: 1500; backdrop-filter: blur(2px); }
+        .fab-volver { position: fixed; bottom: 24px; right: 24px; background: #212529; color: #fff; border: none; border-radius: 50px; padding: 14px 24px; font-weight: bold; box-shadow: 0 6px 15px rgba(0,0,0,0.25); cursor: pointer; z-index: 1500; font-size: 16px; }
+        .fab-fullscreen { position: fixed; top: 14px; right: 14px; background: rgba(33, 37, 41, 0.75); color: #fff; border: none; border-radius: 10px; padding: 8px 14px; font-size: 14px; font-weight: bold; cursor: pointer; z-index: 1500; backdrop-filter: blur(2px); }
 
         /* ================== 8.- ESTILOS DE IMPRESIÓN ================== */
         #zona-impresion { display: none; }
@@ -196,9 +198,9 @@
         <div class="header-menu">
             <div>
                 <h2 id="texto-bienvenida" style="margin: 0; text-align: left;">Hola, Doctor</h2>
-                <span style="font-size: 0.85em; color: #6c757d;">Selecciona una operación</span>
+                <span style="font-size: 0.9em; color: #6c757d;">Selecciona una operación</span>
             </div>
-            <button class="btn-cancelar" style="width: auto; padding: 8px 16px; margin: 0;" onclick="window.cerrarSesion()">🔒 Cerrar Sesión</button>
+            <button class="btn-cancelar" style="width: auto; padding: 10px 18px; margin: 0;" onclick="window.cerrarSesion()">🔒 Cerrar Sesión</button>
         </div>
 
         <div class="menu-seccion-titulo">Operaciones Médicas y Caja</div>
@@ -258,11 +260,11 @@
     <!-- ================== 11.- PANTALLA COTIZACIÓN ================== -->
     <div id="pantalla-cotizacion" class="contenedor oculto">
         <h2 style="color: #6f42c1;">📝 Cotización / Presupuesto</h2>
-        <p style="text-align: center; font-size: 0.85em; color: #6c757d; margin-top: -10px;">No descuenta inventario ni afecta el corte de caja</p>
+        <p style="text-align: center; font-size: 0.95em; color: #6c757d; margin-top: -10px;">No descuenta inventario ni afecta el corte de caja</p>
 
         <button id="btn-toggle-paciente-cot" class="btn" style="background:#f8f5ff; color:#6f42c1; border:1px solid #d0bfff; margin-top:5px;" onclick="window.toggleMostradorCotizacion()">➕ Agregar Cliente / Paciente</button>
         
-        <div id="campos-paciente-cot" class="oculto" style="background:#f8f9fa; padding:12px; border-radius:12px; margin-top:10px; border:1px solid #dee2e6;">
+        <div id="campos-paciente-cot" class="oculto" style="background:#f8f9fa; padding:14px; border-radius:12px; margin-top:12px; border:1px solid #dee2e6;">
             <div class="fila-flex">
                 <div class="col-flex-1">
                     <label style="margin-top:0;">Nombre del Dueño</label>
@@ -275,10 +277,10 @@
             </div>
         </div>
 
-        <div class="fila-flex" style="margin-top: 10px;">
+        <div class="fila-flex" style="margin-top: 12px;">
             <div class="col-flex-2 autocomplete-container">
                 <label>Buscar Producto / Servicio <span id="lbl-unidad-cot" style="color:#6f42c1;"></span></label>
-                <input type="text" id="buscador-cot" placeholder="Escribe al menos 3 letras..." oninput="window.buscarAutocomplete('buscador-cot', 'drop-cot', window.seleccionarItemCotizacion)">
+                <input type="text" id="buscador-cot" placeholder="Escribe al menos 2 letras..." oninput="window.buscarAutocomplete('buscador-cot', 'drop-cot', window.seleccionarItemCotizacion)">
                 <div id="drop-cot" class="autocomplete-dropdown oculto"></div>
             </div>
             <div class="col-flex-1">
@@ -287,26 +289,26 @@
             </div>
         </div>
 
-        <div class="fila-flex" style="margin-top: 8px;">
+        <div class="fila-flex" style="margin-top: 10px;">
             <div class="col-flex-1">
                 <label>Cantidad</label>
-                <div style="display:flex; gap:5px; align-items:center;">
+                <div style="display:flex; gap:6px; align-items:center;">
                     <button type="button" class="btn-cant" style="color:#6f42c1;" onclick="window.modificarCantidadCotizacion(-1)">-</button>
                     <input type="number" id="cantidad-cot" value="1" step="0.1" style="text-align:center;">
                     <button type="button" class="btn-cant" style="color:#6f42c1;" onclick="window.modificarCantidadCotizacion(1)">+</button>
                 </div>
             </div>
             <div class="col-flex-1" style="text-align:center;">
-                <span style="font-size:0.85em; color:#6c757d; display:block;">Stock en Clínica:</span>
-                <strong id="stock-disp-cot" style="font-size:1.2em; color:#6f42c1;">--</strong>
+                <span style="font-size:0.9em; color:#6c757d; display:block;">Stock en Clínica:</span>
+                <strong id="stock-disp-cot" style="font-size:1.3em; color:#6f42c1;">--</strong>
             </div>
             <div class="col-flex-1">
                 <button type="button" class="btn-agregar" style="width:100%; background:#6f42c1;" onclick="window.agregarAlCarritoCotizacion()">➕ Agregar</button>
             </div>
         </div>
 
-        <div style="background:#f8f9fa; padding:10px; border-radius:10px; margin-top:12px; border:1px dashed #ced4da;">
-            <span style="font-size:0.85em; font-weight:bold; color:#495057;">Concepto Extra / Cirugía / Estudio Manual:</span>
+        <div style="background:#f8f9fa; padding:12px; border-radius:12px; margin-top:14px; border:1px dashed #ced4da;">
+            <span style="font-size:0.95em; font-weight:bold; color:#495057;">Concepto Extra / Cirugía / Estudio Manual:</span>
             <div class="fila-flex">
                 <div class="col-flex-2"><input type="text" id="concepto-extra-cot" placeholder="Ej. Ultrasonido abdominal"></div>
                 <div class="col-flex-1"><input type="number" id="monto-extra-cot" placeholder="Monto $"></div>
@@ -317,11 +319,11 @@
         <div id="carrito-cot-lista" class="carrito-box"><p style="text-align:center;color:#adb5bd">Vacío</p></div>
 
         <div class="panel-total-morado">
-            <div style="display:flex; justify-content:flex-end; align-items:center; gap:10px; margin-bottom:8px;">
+            <div style="display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-bottom:10px;">
                 <label style="margin:0;">Descuento Sugerido ($):</label>
-                <input type="number" id="valor-descuento-cot" placeholder="0.00" style="width:120px; text-align:right;" oninput="window.calcularTotalCotizacion()">
+                <input type="number" id="valor-descuento-cot" placeholder="0.00" style="width:140px; text-align:right;" oninput="window.calcularTotalCotizacion()">
             </div>
-            <div style="font-size: 1.5em; font-weight: 900; color: #59359a;">TOTAL ESTIMADO: $<span id="total-cotizar">0.00</span></div>
+            <div style="font-size: 1.6em; font-weight: 900; color: #59359a;">TOTAL ESTIMADO: $<span id="total-cotizar">0.00</span></div>
         </div>
 
         <button class="btn btn-guardar-morado" onclick="window.imprimirTicketCotizacion()">🖨️ Imprimir Ticket de Cotización</button>
@@ -334,7 +336,7 @@
         
         <button id="btn-toggle-paciente" class="btn" style="background:#e0f7fa; color:#0caeb9; border:1px solid #b2ebf2; margin-top:5px;" onclick="window.toggleMostrador()">➕ Agregar Cliente / Paciente</button>
         
-        <div id="campos-paciente" class="oculto" style="background:#f8f9fa; padding:12px; border-radius:12px; margin-top:10px; border:1px solid #dee2e6;">
+        <div id="campos-paciente" class="oculto" style="background:#f8f9fa; padding:14px; border-radius:12px; margin-top:12px; border:1px solid #dee2e6;">
             <div class="fila-flex">
                 <div class="col-flex-1">
                     <label style="margin-top:0;">Nombre del Dueño</label>
@@ -347,10 +349,10 @@
             </div>
         </div>
 
-        <div class="fila-flex" style="margin-top: 10px;">
+        <div class="fila-flex" style="margin-top: 12px;">
             <div class="col-flex-2 autocomplete-container">
                 <label>Buscar Producto / Servicio <span id="lbl-unidad-venta" style="color:#0caeb9;"></span></label>
-                <input type="text" id="buscador-pos" placeholder="Escribe al menos 3 letras..." oninput="window.buscarAutocomplete('buscador-pos', 'drop-pos', window.seleccionarItemPos)">
+                <input type="text" id="buscador-pos" placeholder="Escribe al menos 2 letras..." oninput="window.buscarAutocomplete('buscador-pos', 'drop-pos', window.seleccionarItemPos)">
                 <div id="drop-pos" class="autocomplete-dropdown oculto"></div>
             </div>
             <div class="col-flex-1">
@@ -359,26 +361,26 @@
             </div>
         </div>
 
-        <div class="fila-flex" style="margin-top: 8px;">
+        <div class="fila-flex" style="margin-top: 10px;">
             <div class="col-flex-1">
                 <label>Cantidad</label>
-                <div style="display:flex; gap:5px; align-items:center;">
+                <div style="display:flex; gap:6px; align-items:center;">
                     <button type="button" class="btn-cant" onclick="window.modificarCantidadVenta(-1)">-</button>
                     <input type="number" id="cantidad-pos" value="1" step="0.1" style="text-align:center;">
                     <button type="button" class="btn-cant" onclick="window.modificarCantidadVenta(1)">+</button>
                 </div>
             </div>
             <div class="col-flex-1" style="text-align:center;">
-                <span style="font-size:0.85em; color:#6c757d; display:block;">Disponible:</span>
-                <strong id="stock-disp-venta" style="font-size:1.2em; color:#0caeb9;">--</strong>
+                <span style="font-size:0.9em; color:#6c757d; display:block;">Disponible:</span>
+                <strong id="stock-disp-venta" style="font-size:1.3em; color:#0caeb9;">--</strong>
             </div>
             <div class="col-flex-1">
                 <button type="button" class="btn-agregar" style="width:100%;" onclick="window.agregarAlCarrito()">➕ Agregar</button>
             </div>
         </div>
 
-        <div style="background:#f8f9fa; padding:10px; border-radius:10px; margin-top:12px; border:1px dashed #ced4da;">
-            <span style="font-size:0.85em; font-weight:bold; color:#495057;">Cargo Extra / Servicio Manual:</span>
+        <div style="background:#f8f9fa; padding:12px; border-radius:12px; margin-top:14px; border:1px dashed #ced4da;">
+            <span style="font-size:0.95em; font-weight:bold; color:#495057;">Cargo Extra / Servicio Manual:</span>
             <div class="fila-flex">
                 <div class="col-flex-2"><input type="text" id="concepto-extra" placeholder="Concepto manual"></div>
                 <div class="col-flex-1"><input type="number" id="monto-extra" placeholder="Monto $"></div>
@@ -389,31 +391,31 @@
         <div id="carrito-lista" class="carrito-box"><p style="text-align:center;color:#adb5bd">Vacío</p></div>
 
         <div class="panel-total">
-            <div style="display:flex; justify-content:flex-end; align-items:center; gap:10px; margin-bottom:8px;">
+            <div style="display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-bottom:10px;">
                 <label style="margin:0;">Descuento ($):</label>
-                <input type="number" id="valor-descuento" placeholder="0.00" style="width:120px; text-align:right;" oninput="window.calcularTotal()">
+                <input type="number" id="valor-descuento" placeholder="0.00" style="width:140px; text-align:right;" oninput="window.calcularTotal()">
             </div>
-            <div style="font-size: 1.5em; font-weight: 900; color: #198754;">TOTAL A COBRAR: $<span id="total-cobrar">0.00</span></div>
+            <div style="font-size: 1.6em; font-weight: 900; color: #198754;">TOTAL A COBRAR: $<span id="total-cobrar">0.00</span></div>
         </div>
 
-        <div style="background:#fff; border:1.5px solid #dee2e6; border-radius:12px; padding:12px; margin-top:12px;">
+        <div style="background:#fff; border:1.5px solid #dee2e6; border-radius:14px; padding:14px; margin-top:14px;">
             <label style="margin-top:0;">Métodos de Pago:</label>
             <div class="fila-flex">
                 <div class="col-flex-2"><select id="metodo-pago-1"><option value="Efectivo">💵 Efectivo</option><option value="Tarjeta Débito">💳 Tarjeta Débito</option><option value="Tarjeta Crédito">💳 Tarjeta Crédito</option><option value="Transferencia">🏦 Transferencia</option></select></div>
                 <div class="col-flex-1"><input type="number" id="monto-pago-1" placeholder="Monto" oninput="window.calcularMontoFaltante(1)"></div>
             </div>
-            <div id="caja-pago-2" class="fila-flex oculto" style="margin-top:8px;">
+            <div id="caja-pago-2" class="fila-flex oculto" style="margin-top:10px;">
                 <div class="col-flex-2"><select id="metodo-pago-2"><option value="">-- Seleccionar --</option><option value="Efectivo">💵 Efectivo</option><option value="Tarjeta Débito">💳 Tarjeta Débito</option><option value="Tarjeta Crédito">💳 Tarjeta Crédito</option><option value="Transferencia">🏦 Transferencia</option></select></div>
                 <div class="col-flex-1"><input type="number" id="monto-pago-2" placeholder="Monto" oninput="window.calcularMontoFaltante(2)"></div>
                 <button type="button" class="btn-eliminar-item" onclick="window.ocultarPago(2)">X</button>
             </div>
-            <div id="caja-pago-3" class="fila-flex oculto" style="margin-top:8px;">
+            <div id="caja-pago-3" class="fila-flex oculto" style="margin-top:10px;">
                 <div class="col-flex-2"><select id="metodo-pago-3"><option value="">-- Seleccionar --</option><option value="Efectivo">💵 Efectivo</option><option value="Tarjeta Débito">💳 Tarjeta Débito</option><option value="Tarjeta Crédito">💳 Tarjeta Crédito</option><option value="Transferencia">🏦 Transferencia</option></select></div>
                 <div class="col-flex-1"><input type="number" id="monto-pago-3" placeholder="Monto" oninput="window.calcularMontoFaltante(3)"></div>
                 <button type="button" class="btn-eliminar-item" onclick="window.ocultarPago(3)">X</button>
             </div>
-            <button id="btn-add-pago" type="button" style="background:none; border:none; color:#0caeb9; font-weight:bold; cursor:pointer; margin-top:8px; font-size:0.9em;" onclick="window.agregarFilaPago()">➕ Dividir pago en otro método</button>
-            <div id="texto-cambio" class="oculto" style="margin-top:10px; padding:8px; background:#fff3cd; color:#856404; font-weight:bold; border-radius:8px; text-align:center;"></div>
+            <button id="btn-add-pago" type="button" style="background:none; border:none; color:#0caeb9; font-weight:bold; cursor:pointer; margin-top:10px; font-size:0.95em;" onclick="window.agregarFilaPago()">➕ Dividir pago en otro método</button>
+            <div id="texto-cambio" class="oculto" style="margin-top:12px; padding:10px; background:#fff3cd; color:#856404; font-weight:bold; border-radius:10px; text-align:center;"></div>
         </div>
 
         <button class="btn btn-guardar" onclick="window.procesarVenta(true)">✅ Cobrar e Imprimir Ticket</button>
@@ -438,7 +440,7 @@
             <div class="col-flex-1"><label>Peso (kg)</label><input type="text" id="hosp-peso"></div>
         </div>
 
-        <label style="color:#0caeb9; font-size:1.05em; margin-top:18px;">Seleccionar Formato Legal a Generar:</label>
+        <label style="color:#0caeb9; font-size:1.1em; margin-top:20px;">Seleccionar Formato Legal a Generar:</label>
         <select id="select-formato-legal" onchange="window.mostrarCamposDinamicos()">
             <option value="">-- Seleccionar Formato --</option>
             <option value="AUTORIZACIÓN HOSPITALARIA">1. Autorización Hospitalaria</option>
@@ -450,7 +452,7 @@
         </select>
 
         <!-- Campos Dinámicos -->
-        <div id="campos-auth-hospital" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:12px; border-radius:10px; margin-top:10px;">
+        <div id="campos-auth-hospital" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:14px; border-radius:12px; margin-top:12px;">
             <label>Domicilio Completo *</label><input type="text" id="hosp-domicilio">
             <div class="fila-flex">
                 <div class="col-flex-1"><label>Correo Electrónico *</label><input type="text" id="hosp-correo"></div>
@@ -464,7 +466,7 @@
             <label>Manejo Médico Autorizado *</label><textarea id="hosp-manejo-medico" rows="2"></textarea>
         </div>
 
-        <div id="campos-pension" class="campos-dinamicos oculto" style="background:#fff9db; padding:12px; border-radius:10px; margin-top:10px;">
+        <div id="campos-pension" class="campos-dinamicos oculto" style="background:#fff9db; padding:14px; border-radius:12px; margin-top:12px;">
             <div class="fila-flex">
                 <div class="col-flex-2"><label>Domicilio *</label><input type="text" id="pen-domicilio"></div>
                 <div class="col-flex-1"><label>Tel. Emergencia</label><input type="text" id="pen-tel-emergencia"></div>
@@ -487,7 +489,7 @@
             <label>Cuidados Especiales / Medicación</label><textarea id="pen-cuidados" rows="2"></textarea>
         </div>
 
-        <div id="campos-anestesia" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:12px; border-radius:10px; margin-top:10px;">
+        <div id="campos-anestesia" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:14px; border-radius:12px; margin-top:12px;">
             <div class="fila-flex">
                 <div class="col-flex-2"><label>Calle *</label><input type="text" id="anes-calle"></div>
                 <div class="col-flex-1"><label>Número *</label><input type="text" id="anes-numero"></div>
@@ -498,7 +500,7 @@
                 <div class="col-flex-1"><label>Correo</label><input type="text" id="anes-correo"></div>
                 <div class="col-flex-1"><label>Color Mascota</label><input type="text" id="anes-color"></div>
             </div>
-            <div style="margin-top:10px; display:flex; gap:20px;">
+            <div style="margin-top:12px; display:flex; gap:24px;">
                 <label style="margin:0;"><input type="checkbox" id="anes-proc-anestesico"> Procedimiento Anestésico</label>
                 <label style="margin:0;"><input type="checkbox" id="anes-proc-quirurgico"> Procedimiento Quirúrgico</label>
             </div>
@@ -514,11 +516,11 @@
             </div>
         </div>
 
-        <div id="campos-alta-medica" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:12px; border-radius:10px; margin-top:10px;">
+        <div id="campos-alta-medica" class="campos-dinamicos oculto" style="background:#f8f9fa; padding:14px; border-radius:12px; margin-top:12px;">
             <label>Fecha de Egreso *</label><input type="date" id="alta-med-fecha">
         </div>
 
-        <div id="campos-alta-voluntaria" class="campos-dinamicos oculto" style="background:#fff0f0; padding:12px; border-radius:10px; margin-top:10px;">
+        <div id="campos-alta-voluntaria" class="campos-dinamicos oculto" style="background:#fff0f0; padding:14px; border-radius:12px; margin-top:12px;">
             <div class="fila-flex">
                 <div class="col-flex-1"><label>Fecha Ingreso *</label><input type="date" id="alta-f-ingreso"></div>
                 <div class="col-flex-1"><label>Fecha Egreso</label><input type="date" id="alta-f-egreso"></div>
@@ -530,16 +532,16 @@
             <label>Motivo de Alta Voluntaria *</label><textarea id="alta-motivo" rows="2"></textarea>
         </div>
 
-        <div id="campos-salida-pension" class="campos-dinamicos oculto" style="background:#e0f7fa; padding:12px; border-radius:10px; margin-top:10px;">
-            <p style="margin:0; font-size:0.9em;">Se generará el recibo de conformidad de entrega de mascota de pensión.</p>
+        <div id="campos-salida-pension" class="campos-dinamicos oculto" style="background:#e0f7fa; padding:14px; border-radius:12px; margin-top:12px;">
+            <p style="margin:0; font-size:0.95em;">Se generará el recibo de conformidad de entrega de mascota de pensión.</p>
         </div>
 
         <button id="btn-leer-firmar" class="btn btn-guardar-azul oculto" onclick="window.abrirLecturaYFirma()">👁️ Vista Previa del Documento</button>
 
         <div id="zona-firmas-oculta" class="caja-firma oculto">
             <label style="margin-top:0;">Firma Digital del Propietario:</label>
-            <canvas id="canvas-cliente" height="160"></canvas>
-            <button type="button" class="btn-cancelar" style="width:auto; padding:6px 15px; font-size:0.85em;" onclick="window.limpiarFirma('cliente')">Limpiar Firma</button>
+            <canvas id="canvas-cliente" height="180"></canvas>
+            <button type="button" class="btn-cancelar" style="width:auto; padding:8px 18px; font-size:0.9em;" onclick="window.limpiarFirma('cliente')">Limpiar Firma</button>
         </div>
 
         <button id="btn-final-hosp" class="btn btn-guardar" disabled onclick="window.abrirOpcionesGuardado()">✅ Finalizar y Guardar Formato</button>
@@ -554,26 +556,26 @@
             <button id="filtro-agrupado-ayer" class="btn-filtro" onclick="window.cambiarFiltroAgrupado('ayer')">Ayer</button>
             <button id="filtro-agrupado-semana" class="btn-filtro" onclick="window.cambiarFiltroAgrupado('semana')">7 Días</button>
             <button id="filtro-agrupado-mes" class="btn-filtro" onclick="window.cambiarFiltroAgrupado('mes')">Este Mes</button>
-            <input type="month" id="filtro-agrupado-mes-exacto" style="width:auto; padding:6px;" onchange="window.cambiarFiltroAgrupado('mes-exacto')">
+            <input type="month" id="filtro-agrupado-mes-exacto" style="width:auto; padding:8px;" onchange="window.cambiarFiltroAgrupado('mes-exacto')">
             <button id="btn-exportar-excel" class="btn-agregar oculto" style="margin:0; background:#198754;" onclick="window.exportarReporteExcel()">📥 Excel</button>
         </div>
-        <input type="text" id="buscador-agrupado" placeholder="Buscar..." oninput="window.filtrarBusquedaAgrupada()" style="margin-bottom:15px;">
+        <input type="text" id="buscador-agrupado" placeholder="Buscar..." oninput="window.filtrarBusquedaAgrupada()" style="margin-bottom:16px;">
         
-        <div id="resumen-agrupado" style="background:linear-gradient(135deg, #0caeb9, #098e97); color:#fff; padding:18px; border-radius:14px; margin-bottom:15px; text-align:center;">
-            <div style="font-size:0.9em; opacity:0.9;">INGRESO NETO TOTAL</div>
-            <div style="font-size:2.2em; font-weight:900;">$<span id="agrupado-gran-total">0.00</span></div>
-            <div style="font-size:0.85em; margin-top:5px;">Descuentos: -$<span id="agrupado-gran-descuento">0.00</span> | Devoluciones: -$<span id="agrupado-gran-devoluciones">0.00</span></div>
-            <div id="caja-desglose-metodos-global" style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-top:12px; font-size:0.85em;"></div>
-            <div id="caja-desglose-descuentos-usuarios" style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-top:8px;"></div>
+        <div id="resumen-agrupado" style="background:linear-gradient(135deg, #0caeb9, #098e97); color:#fff; padding:20px; border-radius:16px; margin-bottom:18px; text-align:center;">
+            <div style="font-size:0.95em; opacity:0.9;">INGRESO NETO TOTAL</div>
+            <div style="font-size:2.4em; font-weight:900;">$<span id="agrupado-gran-total">0.00</span></div>
+            <div style="font-size:0.9em; margin-top:6px;">Descuentos: -$<span id="agrupado-gran-descuento">0.00</span> | Devoluciones: -$<span id="agrupado-gran-devoluciones">0.00</span></div>
+            <div id="caja-desglose-metodos-global" style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:14px; font-size:0.9em;"></div>
+            <div id="caja-desglose-descuentos-usuarios" style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:10px;"></div>
         </div>
 
-        <h3 id="subtitulo-lista-agrupada" style="text-align:left; font-size:1em; color:#495057;">Desglose:</h3>
+        <h3 id="subtitulo-lista-agrupada" style="text-align:left; font-size:1.1em; color:#495057;">Desglose:</h3>
         <div id="lista-agrupada"></div>
     </div>
 
     <div id="pantalla-ver-inventario" class="contenedor oculto">
         <h2>📦 Inventario Actual y Servicios</h2>
-        <div class="fila-flex" style="margin-bottom:15px;">
+        <div class="fila-flex" style="margin-bottom:18px;">
             <div class="col-flex-2"><input type="text" id="busqueda-inv-texto" placeholder="🔍 Buscar por nombre..." oninput="window.filtrarInventario()"></div>
             <div class="col-flex-1"><select id="busqueda-inv-tipo" onchange="window.filtrarInventario()"><option value="todos">Todos</option><option value="producto">Físicos</option><option value="servicio">Servicios</option></select></div>
             <div class="col-flex-1"><select id="busqueda-inv-stock" onchange="window.filtrarInventario()"><option value="todos">Todo Stock</option><option value="bajo">⚠️ Bajo Stock</option></select></div>
@@ -613,18 +615,18 @@
         <div class="fila-flex">
             <div class="col-flex-2 autocomplete-container">
                 <label>Buscar Producto <span id="lbl-unidad-entrada" style="color:#0caeb9;"></span></label>
-                <input type="text" id="buscador-entrada" placeholder="Escribe al menos 3 letras..." oninput="window.buscarAutocomplete('buscador-entrada', 'drop-entrada', window.seleccionarItemEntrada)">
+                <input type="text" id="buscador-entrada" placeholder="Escribe al menos 2 letras..." oninput="window.buscarAutocomplete('buscador-entrada', 'drop-entrada', window.seleccionarItemEntrada)">
                 <div id="drop-entrada" class="autocomplete-dropdown oculto"></div>
             </div>
             <div class="col-flex-1" style="text-align:center;">
-                <span style="font-size:0.85em; color:#6c757d;">Stock Actual:</span><br>
-                <strong id="stock-disp-entrada" style="font-size:1.2em; color:#0caeb9;">--</strong>
+                <span style="font-size:0.9em; color:#6c757d;">Stock Actual:</span><br>
+                <strong id="stock-disp-entrada" style="font-size:1.3em; color:#0caeb9;">--</strong>
             </div>
         </div>
-        <div class="fila-flex" style="margin-top:10px;">
+        <div class="fila-flex" style="margin-top:12px;">
             <div class="col-flex-1">
                 <label>Cantidad a Sumar</label>
-                <div style="display:flex; gap:5px;">
+                <div style="display:flex; gap:6px;">
                     <button type="button" class="btn-cant" onclick="window.modificarCantidadEntrada(-1)">-</button>
                     <input type="number" id="cantidad-entrada" value="1" step="0.1" style="text-align:center;">
                     <button type="button" class="btn-cant" onclick="window.modificarCantidadEntrada(1)">+</button>
@@ -646,14 +648,14 @@
         </select>
         <div class="autocomplete-container">
             <label>Buscar Producto</label>
-            <input type="text" id="qr-baja-inv" placeholder="Escribe al menos 3 letras..." oninput="window.buscarAutocomplete('qr-baja-inv', 'drop-baja', window.seleccionarBajaInv)">
+            <input type="text" id="qr-baja-inv" placeholder="Escribe al menos 2 letras..." oninput="window.buscarAutocomplete('qr-baja-inv', 'drop-baja', window.seleccionarBajaInv)">
             <div id="drop-baja" class="autocomplete-dropdown oculto"></div>
         </div>
         <div class="fila-flex">
             <div class="col-flex-1"><label>Cantidad</label><input type="number" id="cantidad-baja-inv" step="0.1" oninput="window.calcularReembolsoBaja()"></div>
             <div class="col-flex-2"><label>Motivo</label><input type="text" id="motivo-baja-inv" placeholder="Ej. Producto caducado / Cambio"></div>
         </div>
-        <div id="caja-reembolso-baja" class="fila-flex oculto" style="background:#fff0f0; padding:10px; border-radius:10px; margin-top:10px;">
+        <div id="caja-reembolso-baja" class="fila-flex oculto" style="background:#fff0f0; padding:12px; border-radius:12px; margin-top:12px;">
             <div class="col-flex-1"><label>Monto a Reembolsar ($)</label><input type="number" id="monto-reembolso-baja" step="0.01"></div>
             <div class="col-flex-1"><label>Método Reembolso</label><select id="metodo-reembolso-baja"><option value="Efectivo">Efectivo</option><option value="Transferencia">Transferencia</option></select></div>
         </div>
@@ -663,7 +665,7 @@
 
     <div id="pantalla-historial-inventario" class="contenedor oculto">
         <h2>📜 Historial de Movimientos de Almacén</h2>
-        <div class="fila-flex" style="margin-bottom:15px;">
+        <div class="fila-flex" style="margin-bottom:18px;">
             <div class="col-flex-2"><input type="text" id="buscador-hist-inv" placeholder="Buscar producto..." oninput="window.buscarHistorialInventario()"></div>
             <div class="col-flex-1"><select id="filtro-tipo-hist-inv" onchange="window.buscarHistorialInventario()"><option value="todos">Todos</option><option value="Alta">Altas / Ingresos</option><option value="Edición">Ediciones</option><option value="Merma">Mermas</option><option value="Devolución">Devoluciones</option><option value="Eliminación">Eliminaciones</option></select></div>
             <div class="col-flex-1"><select id="filtro-fecha-hist-inv" onchange="window.buscarHistorialInventario()"><option value="todos">Todo el tiempo</option><option value="hoy">Hoy</option><option value="semana">7 Días</option><option value="mes">30 Días</option></select></div>
@@ -673,8 +675,8 @@
 
     <div id="pantalla-usuarios" class="contenedor oculto">
         <h2>👥 Administración de Personal y PINs</h2>
-        <div style="background:#f8f9fa; padding:15px; border-radius:12px; margin-bottom:20px;">
-            <h3 style="margin-top:0; font-size:1em;">Registrar Nuevo Usuario</h3>
+        <div style="background:#f8f9fa; padding:18px; border-radius:14px; margin-bottom:20px;">
+            <h3 style="margin-top:0; font-size:1.1em;">Registrar Nuevo Usuario</h3>
             <div class="fila-flex">
                 <div class="col-flex-2"><label>Nombre</label><input type="text" id="nuevo-usuario-nombre" placeholder="Ej. Dra. Ana"></div>
                 <div class="col-flex-1"><label>PIN (4 dígitos)</label><input type="text" id="nuevo-usuario-pin" maxlength="4" placeholder="1234"></div>
@@ -695,7 +697,7 @@
         <label>Seleccionar Archivo Excel (.xlsx / .xls)</label>
         <input type="file" id="excel-file" accept=".xlsx, .xls">
         <button class="btn btn-guardar-azul" onclick="window.procesarExcel()">🚀 Procesar Archivo Excel</button>
-        <div id="excel-resultado" style="margin-top:15px; font-weight:bold; text-align:center;"></div>
+        <div id="excel-resultado" style="margin-top:16px; font-weight:bold; text-align:center;"></div>
     </div>
 
     <!-- MODALES -->
@@ -708,7 +710,7 @@
     </div>
 
     <div id="modal-opciones-guardar" class="modal-overlay oculto">
-        <div class="modal-card" style="max-width:450px;">
+        <div class="modal-card" style="max-width:480px;">
             <div class="modal-header"><span>Guardar Formato Legal</span><button style="background:none;border:none;color:#fff;font-size:1.2em;cursor:pointer;" onclick="document.getElementById('modal-opciones-guardar').classList.add('oculto')">✕</button></div>
             <div class="modal-body" style="text-align:center;">
                 <p style="font-weight:bold; margin-top:0;">¿Cómo deseas finalizar este documento?</p>
@@ -726,7 +728,7 @@
     </div>
 
     <div id="modal-sub-detalle" class="modal-overlay oculto" style="z-index:2100;">
-        <div class="modal-card" style="max-width:500px;">
+        <div class="modal-card" style="max-width:540px;">
             <div class="modal-header"><span>Detalle del Registro</span><button style="background:none;border:none;color:#fff;font-size:1.2em;cursor:pointer;" onclick="document.getElementById('modal-sub-detalle').classList.add('oculto')">✕</button></div>
             <div id="cuerpo-modal-sub-detalle" class="modal-body"></div>
         </div>
@@ -734,14 +736,14 @@
 
     <!-- MODAL DE CONFIRMACIÓN PARA ELIMINAR PRODUCTO / SERVICIO (SIN PIN) -->
     <div id="modal-confirmar-eliminar" class="modal-overlay oculto" style="z-index:2200;">
-        <div class="modal-card" style="max-width:430px;">
+        <div class="modal-card" style="max-width:450px;">
             <div class="modal-header" style="background:#dc3545;"><span>⚠️ Confirmar Eliminación</span><button style="background:none;border:none;color:#fff;font-size:1.2em;cursor:pointer;" onclick="window.cerrarModalEliminar()">✕</button></div>
             <div class="modal-body" style="text-align:center; background:#fff;">
                 <p style="font-size:1.05em; color:#212529; margin-top:5px;">¿Estás seguro de que deseas eliminar permanentemente este artículo?</p>
-                <div id="nombre-item-eliminar" style="background:#fff0f0; border:1px solid #ffc9c9; color:#dc3545; font-weight:bold; padding:12px; border-radius:10px; margin:12px 0; font-size:1.1em;"></div>
-                <p style="font-size:0.85em; color:#6c757d; margin-bottom:0;">Esta acción quedará registrada en el Historial de Almacén.</p>
+                <div id="nombre-item-eliminar" style="background:#fff0f0; border:1px solid #ffc9c9; color:#dc3545; font-weight:bold; padding:14px; border-radius:12px; margin:14px 0; font-size:1.15em;"></div>
+                <p style="font-size:0.9em; color:#6c757d; margin-bottom:0;">Esta acción quedará registrada en el Historial de Almacén.</p>
             </div>
-            <div class="modal-footer" style="display:flex; gap:10px;">
+            <div class="modal-footer" style="display:flex; gap:12px;">
                 <button class="btn btn-cancelar" style="margin:0;" onclick="window.cerrarModalEliminar()">Cancelar</button>
                 <button id="btn-ejecutar-eliminacion" class="btn" style="margin:0; background:#dc3545; color:#fff;">🗑️ Sí, Eliminar</button>
             </div>
@@ -750,7 +752,7 @@
 
     <!-- ZONA INVISIBLE DE IMPRESIÓN -->
     <div id="zona-impresion"></div>
-    <!-- LÓGICA JAVASCRIPT SEGURA Y ORGANIZADA -->
+<!-- LÓGICA JAVASCRIPT SEGURA Y ORGANIZADA -->
     <script>
         // ================== 15.- JS: CONFIGURACION Y GLOBALES ================== 
         window.toggleFullScreen = function() {
@@ -1477,650 +1479,576 @@
             let html = `<div class="ticket-print"><div class="info-tienda"><strong>CLÍNICA VETERINARIA VETGRU</strong><br>844-227-5808</div><h2>${titulo}</h2><div class="info-ticket">Fch: ${String(venta.fechaTexto).split(',')[0]}<br>Atendió: ${venta.atendio||venta.doctor||''}<br>P: ${venta.paciente||'Público General'}</div><table><thead><tr><th>C.</th><th>ART</th><th class="col-precio">TOT</th></tr></thead><tbody>${arts}</tbody></table><div class="totales">SUBTOTAL: $${Number(venta.subtotal||0).toFixed(2)}<br>${desc>0?`DESC: -$${desc.toFixed(2)}<br>`:''}<strong>TOTAL: $${Number(venta.totalCobrado||0).toFixed(2)}</strong></div><div class="footer">${pgs}<br><br>Sin validez fiscal</div></div>`;
             let z = document.getElementById('zona-impresion'); if(z) z.innerHTML = html; setTimeout(() => window.print(), 500);
         };
-        // ================== 18.- JS: HOSPITALIZACION Y FORMATOS ================== 
-        window.abrirOpcionesGuardado = function() {
-            let sEl = document.getElementById('select-formato-legal');
-            if(!sEl || sEl.value === "") { window.procesarHospitalizacion('historial'); } 
-            else { document.getElementById('modal-opciones-guardar')?.classList.remove('oculto'); }
-        };
-
-        window.abrirHospitalizacion = function() { 
-            window.cambiarPantalla('pantalla-menu', 'pantalla-hospitalizacion'); 
-            document.getElementById('zona-firmas-oculta')?.classList.add('oculto'); 
-            document.getElementById('btn-leer-firmar')?.classList.add('oculto'); 
-            window.limpiarFirma('cliente'); canvasActivo=false; 
-            
+    // ================== 18.- JS: HOSPITALIZACION Y FORMATOS LEGALES ================== 
+        window.abrirHospitalizacion = function() {
+            window.cambiarPantalla('pantalla-menu', 'pantalla-hospitalizacion');
             document.querySelectorAll('#pantalla-hospitalizacion input, #pantalla-hospitalizacion textarea').forEach(i => {
                 i.value = '';
-                if(i.type==='checkbox') i.checked=false;
+                if(i.type === 'checkbox') i.checked = false;
             });
-            document.querySelectorAll('#pantalla-hospitalizacion select').forEach(s => s.value = '');
-
-            let sfl = document.getElementById('select-formato-legal'); if(sfl) sfl.value=""; 
-            window.mostrarCamposDinamicos(); window.initFirmas(); 
+            let sel = document.getElementById('select-formato-legal');
+            if(sel) sel.value = '';
+            document.querySelectorAll('.campos-dinamicos').forEach(d => d.classList.add('oculto'));
+            document.getElementById('btn-leer-firmar')?.classList.add('oculto');
+            document.getElementById('zona-firmas-oculta')?.classList.add('oculto');
+            let btnF = document.getElementById('btn-final-hosp');
+            if(btnF) btnF.disabled = true;
+            firmaCapturada = false;
+            canvasActivo = false;
         };
-        
-        window.mostrarCamposDinamicos = function() { 
-            let sEl = document.getElementById('select-formato-legal'); if(!sEl) return; const s = sEl.value; 
-            document.querySelectorAll('.campos-dinamicos').forEach(d=>d.classList.add('oculto')); 
-            let bl = document.getElementById('btn-leer-firmar'); 
-            let zf = document.getElementById('zona-firmas-oculta'); 
-            let btnG = document.getElementById('btn-final-hosp');
 
-            if(s) { 
-                let map={ "AUTORIZACIÓN HOSPITALARIA":'campos-auth-hospital', "CONTRATO DE PENSIÓN":'campos-pension', "ALTA VOLUNTARIA":'campos-alta-voluntaria', "ALTA MÉDICA":'campos-alta-medica', "SALIDA DE PENSIÓN":'campos-salida-pension', "AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO":'campos-anestesia' }; 
-                if(map[s]) document.getElementById(map[s])?.classList.remove('oculto'); 
-                if(bl) bl.classList.remove('oculto'); 
-                if(zf) zf.classList.remove('oculto'); 
-                if(btnG) btnG.disabled = false;
-                setTimeout(window.resizeCanvases, 50); canvasActivo=true;
-            } else {
-                if(bl) bl.classList.add('oculto'); 
-                if(zf) zf.classList.add('oculto');
-                if(btnG) btnG.disabled = true;
+        window.mostrarCamposDinamicos = function() {
+            let fmt = document.getElementById('select-formato-legal')?.value;
+            document.querySelectorAll('.campos-dinamicos').forEach(d => d.classList.add('oculto'));
+            let btnLeer = document.getElementById('btn-leer-firmar');
+            let zonaFirma = document.getElementById('zona-firmas-oculta');
+            let btnFinal = document.getElementById('btn-final-hosp');
+
+            if(!fmt) {
+                btnLeer?.classList.add('oculto');
+                zonaFirma?.classList.add('oculto');
+                if(btnFinal) btnFinal.disabled = true;
+                return;
+            }
+
+            if(fmt === 'AUTORIZACIÓN HOSPITALARIA') document.getElementById('campos-auth-hospital')?.classList.remove('oculto');
+            else if(fmt === 'CONTRATO DE PENSIÓN') document.getElementById('campos-pension')?.classList.remove('oculto');
+            else if(fmt === 'AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO') document.getElementById('campos-anestesia')?.classList.remove('oculto');
+            else if(fmt === 'ALTA MÉDICA') document.getElementById('campos-alta-medica')?.classList.remove('oculto');
+            else if(fmt === 'ALTA VOLUNTARIA') document.getElementById('campos-alta-voluntaria')?.classList.remove('oculto');
+            else if(fmt === 'SALIDA DE PENSIÓN') document.getElementById('campos-salida-pension')?.classList.remove('oculto');
+
+            btnLeer?.classList.remove('oculto');
+            zonaFirma?.classList.remove('oculto');
+            if(btnFinal) btnFinal.disabled = false;
+            setTimeout(() => window.inicializarCanvasFirma(), 150);
+        };
+
+        window.inicializarCanvasFirma = function() {
+            const canvas = document.getElementById('canvas-cliente');
+            if(!canvas) return;
+            const rect = canvas.getBoundingClientRect();
+            canvas.width = rect.width > 0 ? rect.width : 500;
+            canvas.height = 180;
+            ctxActivo = canvas.getContext('2d');
+            ctxActivo.lineWidth = 2.5;
+            ctxActivo.lineCap = 'round';
+            ctxActivo.strokeStyle = '#000';
+
+            if(canvasActivo) return;
+            canvasActivo = true;
+
+            const getPos = (e) => {
+                const r = canvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                return { x: clientX - r.left, y: clientY - r.top };
+            };
+
+            const startDraw = (e) => {
+                isDrawing = true;
+                firmaCapturada = true;
+                const p = getPos(e);
+                ctxActivo.beginPath();
+                ctxActivo.moveTo(p.x, p.y);
+            };
+            const draw = (e) => {
+                if(!isDrawing) return;
+                if(e.cancelable) e.preventDefault();
+                const p = getPos(e);
+                ctxActivo.lineTo(p.x, p.y);
+                ctxActivo.stroke();
+            };
+            const endDraw = () => { isDrawing = false; };
+
+            canvas.addEventListener('mousedown', startDraw);
+            canvas.addEventListener('mousemove', draw);
+            canvas.addEventListener('mouseup', endDraw);
+            canvas.addEventListener('mouseleave', endDraw);
+            canvas.addEventListener('touchstart', startDraw, { passive: false });
+            canvas.addEventListener('touchmove', draw, { passive: false });
+            canvas.addEventListener('touchend', endDraw);
+        };
+
+        window.limpiarFirma = function() {
+            const canvas = document.getElementById('canvas-cliente');
+            if(canvas && ctxActivo) {
+                ctxActivo.clearRect(0, 0, canvas.width, canvas.height);
+                firmaCapturada = false;
             }
         };
 
-        window.validarCamposHosp = function() {
-            let f = document.getElementById('select-formato-legal')?.value;
-            const v = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
-            
-            if(!v('hosp-dueno') || !v('hosp-paciente') || !v('hosp-tel') || !v('hosp-raza') || !v('hosp-edad')) { 
-                alert("⚠️ Llena Dueño, Paciente, Teléfono, Raza y Edad en la sección superior."); 
-                return false; 
-            }
-            
-            if(f === "AUTORIZACIÓN HOSPITALARIA") {
-                if(!v('hosp-domicilio') || !v('hosp-correo') || !v('hosp-manejo-medico')) { 
-                    alert("⚠️ Faltan campos obligatorios: Domicilio, Correo y/o Manejo Médico."); return false; 
+        window.recopilarDatosFormato = function() {
+            const fmt = document.getElementById('select-formato-legal')?.value || '';
+            const canvas = document.getElementById('canvas-cliente');
+            const firmaBase64 = (canvas && firmaCapturada) ? canvas.toDataURL('image/png') : '';
+
+            return {
+                formatoLegal: fmt,
+                dueno: document.getElementById('hosp-dueno')?.value.trim() || '',
+                telefono: document.getElementById('hosp-tel')?.value.trim() || '',
+                paciente: document.getElementById('hosp-paciente')?.value.trim() || '',
+                raza: document.getElementById('hosp-raza')?.value.trim() || '',
+                edad: document.getElementById('hosp-edad')?.value.trim() || '',
+                sexo: document.getElementById('hosp-sexo')?.value || '',
+                peso: document.getElementById('hosp-peso')?.value.trim() || '',
+                doctor: window.usuarioLogueado ? window.usuarioLogueado.nombre : 'Médico Veterinario',
+                fechaTexto: new Date().toLocaleString('es-MX'),
+                timestamp: Date.now(),
+                firmaCliente: firmaBase64,
+                detalles: {
+                    // Autorización Hospitalaria
+                    domicilio: document.getElementById('hosp-domicilio')?.value.trim() || '',
+                    correo: document.getElementById('hosp-correo')?.value.trim() || '',
+                    nacimiento: document.getElementById('hosp-nacimiento')?.value || '',
+                    vacSextuple: document.getElementById('hosp-vac-sextuple')?.value.trim() || '',
+                    vacRabia: document.getElementById('hosp-vac-rabia')?.value.trim() || '',
+                    vacDesp: document.getElementById('hosp-vac-desp')?.value.trim() || '',
+                    manejoMedico: document.getElementById('hosp-manejo-medico')?.value.trim() || '',
+                    // Pensión
+                    penDomicilio: document.getElementById('pen-domicilio')?.value.trim() || '',
+                    penTelEmergencia: document.getElementById('pen-tel-emergencia')?.value.trim() || '',
+                    penEntrada: document.getElementById('pen-entrada')?.value || '',
+                    penSalida: document.getElementById('pen-salida')?.value || '',
+                    penHoraRecepcion: document.getElementById('pen-hora-recepcion')?.value.trim() || '',
+                    penCosto: document.getElementById('pen-costo')?.value || '',
+                    penAlergias: document.getElementById('pen-alergias')?.value.trim() || '',
+                    penSinComida: document.getElementById('pen-sin-comida')?.value.trim() || '',
+                    penMarca: document.getElementById('pen-marca')?.value.trim() || '',
+                    penHorario: document.getElementById('pen-horario')?.value.trim() || '',
+                    penCantidad: document.getElementById('pen-cantidad')?.value.trim() || '',
+                    penCuidados: document.getElementById('pen-cuidados')?.value.trim() || '',
+                    // Anestesia y Cirugía
+                    anesCalle: document.getElementById('anes-calle')?.value.trim() || '',
+                    anesNumero: document.getElementById('anes-numero')?.value.trim() || '',
+                    anesColonia: document.getElementById('anes-colonia')?.value.trim() || '',
+                    anesCasa: document.getElementById('anes-casa')?.value.trim() || '',
+                    anesCorreo: document.getElementById('anes-correo')?.value.trim() || '',
+                    anesColor: document.getElementById('anes-color')?.value.trim() || '',
+                    anesProcAnestesico: document.getElementById('anes-proc-anestesico')?.checked || false,
+                    anesProcQuirurgico: document.getElementById('anes-proc-quirurgico')?.checked || false,
+                    anesSextuple: document.getElementById('anes-vac-sextuple')?.value.trim() || '',
+                    anesRabia: document.getElementById('anes-vac-rabia')?.value.trim() || '',
+                    anesBordetella: document.getElementById('anes-vac-bordetella')?.value.trim() || '',
+                    anesGiardia: document.getElementById('anes-vac-giardia')?.value.trim() || '',
+                    anesDespInt: document.getElementById('anes-vac-desp-int')?.value.trim() || '',
+                    anesDespExt: document.getElementById('anes-vac-desp-ext')?.value.trim() || '',
+                    // Altas
+                    altaMedFecha: document.getElementById('alta-med-fecha')?.value || '',
+                    altaFIngreso: document.getElementById('alta-f-ingreso')?.value || '',
+                    altaFEgreso: document.getElementById('alta-f-egreso')?.value || '',
+                    altaDxIngreso: document.getElementById('alta-dx-ingreso')?.value.trim() || '',
+                    altaDxEgreso: document.getElementById('alta-dx-egreso')?.value.trim() || '',
+                    altaMotivo: document.getElementById('alta-motivo')?.value.trim() || ''
                 }
-            } else if(f === "CONTRATO DE PENSIÓN") {
-                if(!v('pen-domicilio') || !v('pen-entrada') || !v('pen-salida') || !v('pen-hora-recepcion') || !v('pen-costo') || !v('pen-alergias') || !v('pen-sin-comida') || !v('pen-marca')) {
-                    alert("⚠️ Faltan datos en Pensión. Llena todos los campos marcados en amarillo (Fechas, Costo, Hora, Alergias, Comida)."); return false;
-                }
-            } else if(f === "ALTA VOLUNTARIA") {
-                if(!v('alta-f-ingreso') || !v('alta-motivo')) {
-                    alert("⚠️ Fecha de Ingreso y Motivo de Egreso son obligatorios."); return false;
-                }
-            } else if(f === "AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO") {
-                if(!v('anes-calle') || !v('anes-numero') || !v('anes-colonia')) {
-                    alert("⚠️ Faltan campos obligatorios de Domicilio (Calle, Número, Colonia)."); return false;
-                }
-                let chkA = document.getElementById('anes-proc-anestesico')?.checked;
-                let chkQ = document.getElementById('anes-proc-quirurgico')?.checked;
-                if(!chkA && !chkQ) {
-                    alert("⚠️ Selecciona al menos un procedimiento (Anestésico o Quirúrgico)."); return false;
-                }
-            } else if(f === "ALTA MÉDICA") {
-                if(!v('alta-med-fecha')) {
-                    alert("⚠️ Selecciona la Fecha de Egreso."); return false;
-                }
-            }
-            return true;
-        };
-        
-        window.recopilarDatosHosp = function() {
-            let fEl = document.getElementById('select-formato-legal'); const f = fEl ? fEl.value : "";
-            const valRaw = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
-            const val = (id) => { let v = valRaw(id); return v !== '' ? v : '*'; };
-            
-            let d = { doctor:window.usuarioLogueado?.nombre || '', dueno:val('hosp-dueno'), paciente:val('hosp-paciente'), telefono:val('hosp-tel'), raza:val('hosp-raza'), edad:val('hosp-edad'), sexo:val('hosp-sexo'), peso:val('hosp-peso'), formatoLegal:f };
-            if(f==="AUTORIZACIÓN HOSPITALARIA"){d.domicilio=val('hosp-domicilio');d.correo=val('hosp-correo');d.nacimiento=val('hosp-nacimiento');d.vacSextuple=val('hosp-vac-sextuple');d.vacRabia=val('hosp-vac-rabia');d.vacDesp=val('hosp-vac-desp');d.manejoMedico=val('hosp-manejo-medico');}
-            if(f==="CONTRATO DE PENSIÓN"){d.domicilioPension=val('pen-domicilio');d.penTelEmergencia=val('pen-tel-emergencia');d.penEntrada=val('pen-entrada');d.penSalida=val('pen-salida');d.penHoraRecepcion=val('pen-hora-recepcion');d.penCosto=val('pen-costo');d.penAlergias=val('pen-alergias');d.penSinComida=val('pen-sin-comida');d.penMarca=val('pen-marca');d.penHorario=val('pen-horario');d.penCantidad=val('pen-cantidad');d.penCuidados=val('pen-cuidados');}
-            if(f==="ALTA VOLUNTARIA"){d.altaFechaIn=val('alta-f-ingreso');d.altaDxIn=val('alta-dx-ingreso');d.altaFechaOut=val('alta-f-egreso');d.altaDxOut=val('alta-dx-egreso');d.altaMotivo=val('alta-motivo');}
-            if(f==="ALTA MÉDICA"){d.altaMedFecha=val('alta-med-fecha');}
-            if(f==="AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO"){d.anesCalle=val('anes-calle'); d.anesNumero=val('anes-numero'); d.anesColonia=val('anes-colonia'); d.anesCasa=val('anes-casa'); d.anesCorreo=val('anes-correo'); d.anesColor=val('anes-color'); d.anesProcA=document.getElementById('anes-proc-anestesico')?.checked?'X':' '; d.anesProcQ=document.getElementById('anes-proc-quirurgico')?.checked?'X':' '; d.anesVacS=val('anes-vac-sextuple'); d.anesVacR=val('anes-vac-rabia'); d.anesVacB=val('anes-vac-bordetella'); d.anesVacG=val('anes-vac-giardia'); d.anesVacDI=val('anes-vac-desp-int'); d.anesVacDE=val('anes-vac-desp-ext');}
-            return d;
+            };
         };
 
-        window.abrirLecturaYFirma = function() { 
-            if(!window.validarCamposHosp()) return;
-            let dp = window.recopilarDatosHosp(); 
-            dp.fechaTexto=new Date().toLocaleString('es-MX'); 
-            window.generarHojasLegalesDinamicas(dp, true); 
-            document.getElementById('modal-lectura')?.classList.remove('oculto'); 
-        };
+        window.construirHTMLFormatoLegal = function(reg) {
+            const d = reg.detalles || {};
+            let cuerpoExtra = '';
 
-        window.procesarHospitalizacion = function(imprimir) {
-            if(guardandoBloqueo) return; 
-            let f = document.getElementById('select-formato-legal')?.value;
-            if(!f && imprimir!=='historial') return alert("⚠ Selecciona un Formato Legal.");
-            if(f && !window.validarCamposHosp()) return;
-            
-            let hD = window.recopilarDatosHosp(); 
-            let firm = canvasActivo&&firmaCapturada ? document.getElementById('canvas-cliente').toDataURL() : "";
-            
-            guardandoBloqueo=true; document.body.style.cursor='wait'; 
-            hD.firmaCliente=firm; hD.folio=String(Date.now()).slice(-5); hD.fechaTexto=new Date().toLocaleString('es-MX'); hD.timestamp=Date.now(); hD.fechaReal=firebase.firestore.FieldValue.serverTimestamp();
-            window.db.collection("Historial_Hospitalizacion").add(hD).then(()=>{ 
-                if(imprimir==='hoja') window.generarHojasLegalesDinamicas(hD, false); else alert("✅ Guardado Historial."); 
-                document.getElementById('modal-opciones-guardar')?.classList.add('oculto');
-                guardandoBloqueo=false; document.body.style.cursor='default';
-                window.cerrarSesion(); 
-            }).catch(e=>{alert("Error: "+e.message); guardandoBloqueo=false; document.body.style.cursor='default';});
-        };
-
-        window.generarHojasLegalesDinamicas = function(hosp, isPreview = false) {
-            let htmlFinal = ''; let fch = hosp.fechaTexto ? hosp.fechaTexto.split(',')[0] : ''; let authStr = hosp.formatoLegal || ""; let htmlFirma = hosp.firmaCliente ? `<img src="${hosp.firmaCliente}">` : `<div style="height:45px"></div>`;
-            let cabecera = `<div class="cabecera"><div class="logo-area"><h1 style="color:#0caeb9;margin:0;">Vetgru</h1><p style="color:#0caeb9;margin:0;font-size:9px;letter-spacing:2px;font-weight:bold;">HOSPITAL VETERINARIO</p></div><div class="datos-clinica">Blvd. Luis Donaldo Colosio 2275<br>Esq. Eulalio Gutiérrez.<br>San Alberto, Saltillo Coahuila<br>844 227 58 08</div></div>`;
-            
-            if(authStr === "AUTORIZACIÓN HOSPITALARIA") {
-                htmlFinal = `<div class="receta-print">${cabecera}<h2>AUTORIZACIÓN HOSPITALARIA</h2><p style="text-align:right;font-size:11px">FECHA DE INGRESO: ${fch}</p>
-                <table class="tabla-datos"><tr><td colspan="4" class="bg-gris">DATOS DEL PROPIETARIO</td></tr><tr><td colspan="4">${hosp.dueno||'*'}</td></tr><tr><td colspan="4" class="bg-gris">DOMICILIO</td></tr><tr><td colspan="4">${hosp.domicilio||'*'}</td></tr><tr><td colspan="2" class="bg-gris">TELÉFONO</td><td colspan="2" class="bg-gris">CORREO ELECTRÓNICO</td></tr><tr><td colspan="2">${hosp.telefono||'*'}</td><td colspan="2">${hosp.correo||'*'}</td></tr><tr><td colspan="4" class="bg-gris">DATOS DEL PACIENTE</td></tr><tr><td>NOMBRE: ${hosp.paciente||'*'}</td><td>RAZA: ${hosp.raza||'*'}</td><td colspan="2">SEXO: ${hosp.sexo||'*'}</td></tr><tr><td>FECHA NACIMIENTO: ${hosp.nacimiento||'*'}</td><td>EDAD: ${hosp.edad||'*'}</td><td colspan="2">COLOR: ${hosp.color||'*'}</td></tr></table>
-                <table class="tabla-datos"><tr><td colspan="4" class="bg-gris">VACUNACIONES VERIFICADAS</td></tr><tr><td>MÚLTIPLE/SÉXTUPLE: ${hosp.vacSextuple||'*'}</td><td>RABIA: ${hosp.vacRabia||'*'}</td><td colspan="2">DESPARASITACIÓN: ${hosp.vacDesp||'*'}</td></tr></table>
-                <div class="cuerpo-texto"><p><strong>I.- MANEJO MÉDICO:</strong> Autorizo al equipo médico de VETGRU HOSPITAL VETERINARIO realizar el manejo necesario para el bienestar de mi mascota, el cual es: <u>${hosp.manejoMedico||'*'}</u>.</p><p>Comprendo que la administración de sueros, medicamentos (anestésicos, analgésicos, antibióticos, entre otros) tiene la capacidad de producir reacciones alérgicas en mi mascota que pueden llegar a ser graves; para lo cual en caso de presentarse, autorizo plenamente al equipo médico a tomar acción para contrarrestar estos efectos indeseados. Por lo que comprendo perfectamente que existen riesgos de lesión o muerte para todo paciente sujeto a un procedimiento anestésico.</p></div>
-                <div class="firmas-area"><div class="firma-bloque">${htmlFirma}<div class="firma-linea">NOMBRE, FIRMA DEL PROPIETARIO Y FECHA</div></div></div></div>`;
-            } else if(authStr === "CONTRATO DE PENSIÓN") {
-                htmlFinal = `<div class="receta-print">${cabecera}<p style="text-align:right;font-size:11px">FECHA: <u>${fch}</u></p><h2 style="text-decoration: underline;">CONTRATO DE PRESTACIÓN DE SERVICIO DE PENSIÓN CANINA Y FELINA</h2>
-                <div class="cuerpo-texto"><p>Por medio de la presente yo el Sr. o Sra. <u>${hosp.dueno||'*'}</u> con domicilio en <u>${hosp.domicilioPension||'*'}</u> y teléfono/ celular <u>${hosp.telefono||'*'}</u> autorizo para que mi mascota de nombre <u>${hosp.paciente||'*'}</u>, raza <u>${hosp.raza||'*'}</u>, edad <u>${hosp.edad||'*'}</u>, sexo <u>${hosp.sexo||'*'}</u>, ingrese al servicio de pensión de "VETGRU HOSPITAL VETERINARIO".</p>
-                <p>Hago constatar lo siguiente:</p>
-                <p>1.- He presentado mis verdaderos datos en la reseña de arriba como propietario o responsable de la mascota, los cuales podrán ser usados para beneficio o notificación de esta.</p>
-                <p>2.- Mi mascota ha sido vacunada periódicamente y oportunamente teniendo las vacunas contra las siguientes enfermedades: Distemper canino, Parvovirus, Hepatitis canina, Adenovirus tipo 2, Coronavirus, Leptospira, Parainfluenza, Giardia, Bordetella, Rabia; así como la debida desparasitación interna y la aplicación de un tratamiento efectivo contra pulgas y garrapatas.</p>
-                <p>- En caso de que se detecten con pulgas y/o garrapatas en la mascota, autorizo a VETGRU de dar tratamiento ya sea baño, pipeta, collar o pastilla para eliminar a los parásitos, y estoy consciente de que conlleva un cargo extra.</p>
-                <p>- Estoy consciente de que existe la posibilidad de que mi mascota se enferme, aun estando vacunada. Esto no se debe a ninguna circunstancia o condición de VETGRU y estoy de acuerdo en que VETGRU no es responsable por ninguna enfermedad que mi mascota sufra durante o después de su estancia.</p>
-                <p>3.- La duración de la estancia será desde el día <u>${hosp.penEntrada||'*'}</u> al día <u>${hosp.penSalida||'*'}</u>. <u><strong>Teniendo un costo por día de $${hosp.penCosto||'*'}</strong>; siendo la recepcion a las : <u>${hosp.penHoraRecepcion||'*'}</u> entendiendo que cada 24 horas cuenta como un dia en caso de necesitar entregarlo antes o después de esa hora tendría un costo extra (costo por día), Me comprometo a liquidar todos los gastos generados durante la estancia de mi mascota en VETGRU.</u></p>
-                <p>4.- VETGRU ofrece dos tipos de estancia/ pensión, siendo decisión del mía (propietario) cuál de ellas será, y doy autorización para ello. Mientras la mascota permanezca con nosotros, él o ella podrían estar en contacto con otras Mascotas.</p>
-                <p>- Reconozco y estoy de acuerdo en que, en el caso poco probable de que mi mascota sea lesionada por otra, no haré responsables a VETGRU por los daños.</p>
-                <p>- Si mi mascota lastima a otra, seré el único responsable de cualquier lesión de una o de ambas Mascotas.</p>
-                <p>5.- Autorizo a VETGRU a hacer uso de los servicios veterinarios que estime para garantizar la buena salud de mi mascota, en caso de presenta signos de enfermedad contagiosa autorizo el traslado de la mascota para su aislamiento. Si esto fuese necesario, cubriré todos los gastos generados durante la estancia.</p>
-                </div></div>
-                <div class="receta-print" style="page-break-before: always;"><div class="cuerpo-texto">
-                <p>6.- VETGRU se compromete a cuidar a su mascota, mantenerlo en excelentes condiciones, así como el mantenimiento higiénico-sanitario de las instalaciones para poder brindar un mejor servicio. Se entrega a la mascota en óptimas condiciones.</p>
-                <p>- Como propietario entiendo que en el transcurso de la estancia de mi mascota en la pensión de VETGRU, pueden llegar a suceder accidentes (llámese peleas con otra mascota, golpes o lesiones al momento del juego, que la mascota ingiera algún alimento u objeto fue del alcance de VETGRU, inclusive la muerte de la mascota, entre otros), ya que son seres vivos independientes, así como la posibilidad de presentar pérdida de peso debido al distrés por la separación temporal; de ser así, deslindo de toda responsabilidad a VETGRU durante la estancia de mi mascota y después de ser entregada.</p>
-                <p>-En caso de que mi mascota requiera algún cuidado especial o se encuentre en tratamiento, lo notificare en el apartado de “indicaciones durante sus estancia”, de no ser así, no podré hacer responsable a VETGRU.</p>
-                <p>7.- VETGRU se compromete a avisar al propietario de cualquier incidencia con la mayor brevedad posible, contactando para ello a través del teléfono de aviso que presente en este documento.</p>
-                <p>- En caso de alguna enfermedad, lesión o muerte de la mascota durante su estancia, VETGRU tratará de contactarlo por todos los medios posibles. Le pedimos que nos proporcione varios números telefónicos incluyendo un teléfono de emergencia: <u>${hosp.penTelEmergencia||'*'}</u>.</p>
-                <p>- Si por cualquier circunstancia la mascota falleciese durante su estancia, VETGRU se encargara de realizar una necropsia ante una institución reconocida nacionalmente para poder determinar con exactitud las causas de la muerte, dando mi autorización como propietario con la firma de este contrato. Todos los gastos derivados de estas actuaciones así como los de recogida e incineración del cuerpo por los servicios correspondientes correrán a cargo del propietario, sin perjuicio de las posibles reclamaciones por parte del propietario a la VETGRU.</p>
-                <p>-Estoy consciente de que si mi mascota sí se llegara a enferma, presenta una lesión o incluso la muerte de la mascota durante o después de la estancia en VETGRU, deslindo de toda responsabilidad a VETGRU ya que he entendido los apartados anteriores.</p>
-                <p>8.- Estoy consciente que pasado 10 días después de la fecha pactada de salida, si el propietario no recoge a su mascota, VETGRU podrá entregarlo a los servicios municipales correspondientes, con la consiguiente denuncia por abandono ante las autoridades competentes, sin por ello renunciar a la reclamación de cantidades adeudadas hasta la fecha.</p>
-                <p>9.- VETGRU no se hace responsable de la pérdida o daño de ningún artículo personal o juguete que haya dejado con su Mascota. Para seguridad de todos, las Mascotas deben de ser traídas a las instalaciones con correa.</p>
-                <p>10.- Deberá traer la comida para su mascota. Sugerimos traer alimento de más. Recomendamos traer el alimento separado en bolsas por ración y/o marcar en el bulto del alimento, la ración diaria que debamos suministrar. Favor de informar a VETGRU en caso de que su perro tenga algún tipo de alergias (<u>${hosp.penAlergias||'*'}</u>), en caso de no informar, el propietario está consciente de que VETGRU no se puede hacer responsable por ello. En caso de que su mascota se quede sin comida, favor de confirmar cuál opción prefiere: <u>${hosp.penSinComida||'*'}</u></p>
-                <p>11.- Si por alguna razón consideramos que su mascota puede causar daño, será separado de inmediato. Comprendiendo que mi mascota será llevado a un área polivalente en caso de no tener un comportamiento socialmente aceptable.</p>
-                </div></div>
-                <div class="receta-print" style="page-break-before: always;"><div class="cuerpo-texto">
-                <p>Esto no significa que su mascota haya sido castigada, simplemente hay veces que algunos perros tienen más energía que otros, pero por motivos de seguridad debemos de mantener un ambiente tranquilo.</p>
-                <p>12.- Si mi mascota es hembra y presenta el celo durante su estancia estoy consciente de los riesgos y no hare responsable a VETGRU ante cualquier suceso (quede gestante). VETGRU buscará formar un grupo de puras hembras para que pueda salir a socializar, pero en caso de no ser posible formar tal grupo, la perrita saldrá a un área por si sola.</p>
-                <p>13.- Estoy dispuesto a pagar los gastos generados durante su estancia y liquidar la cuenta al irse a casa (en caso de no liquidar la cuenta en un lapso de una semana, doy autorización a VETGRU a dar en adopción a mi mascota para que tenga una mejor familia). Dejare un depósito o la cantidad total al entregar mi mascota a VETGRU para su estancia.</p>
-                <p><strong>ALIMENTACION:</strong></p><p>Marca: <u>${hosp.penMarca||'*'}</u> Horario: <u>${hosp.penHorario||'*'}</u> Cantidad: <u>${hosp.penCantidad||'*'}</u></p>
-                <p><strong>CUIDADOS ESPECIALES:</strong></p><p><u>${hosp.penCuidados||'________________________________________________________'}</u></p><br>
-                <p>Comprendo que VETGRU HOSPITAL VETERINARIO no forma parte de la tienda, por lo tanto deslindo de toda responsabilidad a la tienda Petco.</p>
-                <p>He leído y entendido todo lo anterior, aceptando términos y condiciones expuestas en este documento.</p>
-                </div><div class="firmas-area" style="margin-top: 50px;"><div class="firma-bloque">${htmlFirma}<div class="firma-linea">NOMBRE Y FIRMA DE AUTORIZACION DE PROPIETARIO</div></div></div>
-                <div style="text-align:center; font-size:10px; margin-top:30px; font-weight:bold;">"VETGRU HOSPITAL VETERINARIO" le agradece su confianza y le recuerda que su mascota estará cuidada según sus recomendaciones y además con el AMOR de nuestro personal, garantizando una bella y confortable estancia mientras usted se encuentra lejos de su mascota.</div></div>`;
-            } else if(authStr === "ALTA VOLUNTARIA") {
-                htmlFinal = `<div class="receta-print">${cabecera}<h2>ALTA VOLUNTARIA</h2><table class="tabla-datos"><tr><td class="bg-gris">PACIENTE:</td><td>${hosp.paciente||'*'}</td></tr><tr><td class="bg-gris">RAZA:</td><td>${hosp.raza||'*'}</td></tr><tr><td class="bg-gris">SEXO:</td><td>${hosp.sexo||'*'}</td></tr><tr><td class="bg-gris">EDAD:</td><td>${hosp.edad||'*'}</td></tr><tr><td class="bg-gris">PROPIETARIO:</td><td>${hosp.dueno||'*'}</td></tr><tr><td class="bg-gris">FECHA DE INGRESO:</td><td>${hosp.altaFechaIn||'*'}</td></tr><tr><td class="bg-gris">DIAGNÓSTICO DE INGRESO:</td><td>${hosp.altaDxIn||'*'}</td></tr><tr><td class="bg-gris">FECHA DE EGRESO:</td><td>${hosp.altaFechaOut||'*'}</td></tr><tr><td class="bg-gris">DIAGNÓSTICO DE EGRESO:</td><td>${hosp.altaDxOut||'*'}</td></tr><tr><td class="bg-gris">MOTIVO DEL EGRESO:</td><td>${hosp.altaMotivo||'*'}</td></tr></table>
-                <div class="cuerpo-texto"><p>POR VOLUNTAD PROPIA Y NO OBSTANTE A LA OPINION DEL PERSONAL MEDICO DE VETGRU HOSPITAL VETERINARIO, HE DECIDIDO SOLICITAR MI “ALTA VOLUNTARIA”, POR LO CUAL EXIMO COMPLETAMENTE DE TODA RESPONSABILIDAD AL ÁREA MEDICA Y A VETGRU HOSPITAL VETERINARIO POR LAS CONSECUENCIAS QUE PUDIERAN SOBREVENIR POR MI DECISIÓN.</p><p>Comprendo que VETGRU HOSPITAL VETERINARIO no forma parte de la tienda, por lo tanto deslindo de toda responsabilidad a la tienda Petco. He leído y entendido todo lo anterior, aceptando términos y condiciones expuestas en este documento.</p></div>
-                <div class="firmas-area"><div class="firma-bloque">${htmlFirma}<div class="firma-linea">NOMBRE, FIRMA DEL PROPIETARIO Y FECHA</div></div></div></div>`;
-            } else if(authStr === "ALTA MÉDICA") {
-                let fEgreso = hosp.altaMedFecha && hosp.altaMedFecha !== '*' ? hosp.altaMedFecha : fch;
-                htmlFinal = `<div class="receta-print">${cabecera}<p style="text-align:center;font-weight:bold;font-size:11px">FECHA EGRESO: ${fEgreso}</p><h2>ALTA HOSPITALARIA</h2><div class="cuerpo-texto"><p>Entendiendo que mi mascota <strong>${hosp.paciente||'*'}</strong> ha sido dada de alta, por lo tanto, me es entregada en óptimas condiciones y estable para continuar el tratamiento en casa. Estoy conforme con el cuidado y manejo médico, así como el diagnostico dado a mi mascota dentro y fuera de VETGRU HOSPITAL VETERINARIO.</p><p>Me comprometo a seguir las instrucciones que el médico me ha dado, así como la administración de sus medicamentos prescritos, no modificar los horarios de administración, ni dosis, ni presentaciones de dichos productos. También debo mantener informado al equipo médico de cualquier cambio diferente que presente mi mascota, y asistir a sus revisiones periódicas. Entiendo que de no notificar al equipo médico dentro del tiempo estimado por el hospital o no seguir con las instrucciones, VETGRU HOSPITAL VETERINARIO y su equipo médico se deslinda de toda responsabilidad o consecuencia que conlleve esto.</p><p>Comprendo que VETGRU HOSPITAL VETERINARIO no forma parte de la tienda, por lo tanto deslindo de toda responsabilidad a la tienda Petco. He leído y entendido todo lo anterior, aceptando términos y condiciones expuestas en este documento.</p></div><div class="firmas-area"><div class="firma-bloque" style="margin-top:60px;">${htmlFirma}<div class="firma-linea">FIRMA DE CONFORMIDAD</div></div></div></div>`;
-            } else if(authStr === "SALIDA DE PENSIÓN") {
-                htmlFinal = `<div class="receta-print">${cabecera}<br><p style="text-align:right;font-size:12px;font-weight:bold;">Fecha: <u>${fch}</u></p><div class="cuerpo-texto" style="font-size: 13px; line-height: 1.8; margin-top: 30px;"><p>Agradecemos plenamente su confianza y habernos permitido cuidar de <strong>${hosp.paciente||'*'}</strong>.</p><p>Yo Sr. O Sra. <strong>${hosp.dueno||'*'}</strong> he recibido a mi mascota en óptimas condiciones, entregándome todos mis artículos personales.</p><p>Para ofrecerle un mejor servicio le pedimos que cualquier anormalidad que note en su mascota, nos sea notificada previo a las 24 horas de haberse entregado a la mascota, ya que de otra manera VETGRU HOSPITAL VETERINARIO no podrá hacerse responsable de los actos sucedidos después de la entrega.</p></div><div class="firmas-area" style="margin-top:80px;"><div class="firma-bloque">${htmlFirma}<div class="firma-linea">NOMBRE Y FIRMA DE AUTORIZACION DE PROPIETARIO</div></div></div></div>`;
-            } else if(authStr === "AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO") {
-                htmlFinal = `<div class="receta-print">${cabecera}
-                <h2>AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO</h2>
-                <p style="text-align:right;font-size:11px;font-weight:bold;">FECHA DE INGRESO: <u>${fch}</u></p>
-                
+            if(reg.formatoLegal === 'AUTORIZACIÓN HOSPITALARIA') {
+                cuerpoExtra = `
                 <table class="tabla-datos">
-                    <tr><td colspan="4" class="bg-gris">DATOS DEL PROPIETARIO</td></tr>
-                    <tr><td colspan="4">NOMBRE(S) Y APELLIDOS: ${hosp.dueno||'*'}</td></tr>
-                    <tr><td colspan="4" class="bg-gris">DOMICILIO</td></tr>
-                    <tr><td colspan="2">CALLE: ${hosp.anesCalle||'*'}</td><td>NUMERO: ${hosp.anesNumero||'*'}</td><td>COLONIA: ${hosp.anesColonia||'*'}</td></tr>
-                    <tr><td colspan="4" class="bg-gris">TELEFONO</td></tr>
-                    <tr><td>CASA: ${hosp.anesCasa||'*'}</td><td colspan="2">CELULAR: ${hosp.telefono||'*'}</td><td>CORREO ELECTRONICO: ${hosp.anesCorreo||'*'}</td></tr>
-                    <tr><td colspan="4" class="bg-gris">DATOS DEL PACIENTE</td></tr>
-                    <tr><td colspan="2">NOMBRE: ${hosp.paciente||'*'}</td><td>RAZA: ${hosp.raza||'*'}</td><td>SEXO: ${hosp.sexo||'*'}</td></tr>
-                    <tr><td colspan="2">EDAD: ${hosp.edad||'*'}</td><td colspan="2">COLOR: ${hosp.anesColor||'*'}</td></tr>
+                    <tr><td class="bg-gris">Domicilio:</td><td colspan="3">${d.domicilio || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Correo:</td><td>${d.correo || 'N/A'}</td><td class="bg-gris">Nacimiento:</td><td>${d.nacimiento || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Séxtuple:</td><td>${d.vacSextuple || 'N/A'}</td><td class="bg-gris">Rabia:</td><td>${d.vacRabia || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Desparasitación:</td><td colspan="3">${d.vacDesp || 'N/A'}</td></tr>
                 </table>
-                
-                <table class="tabla-datos">
-                    <tr><td colspan="4" class="bg-gris">VACUNACIONES</td></tr>
-                    <tr><td style="font-weight:bold; width:30%;">VACUNA</td><td style="font-weight:bold;">FECHA DE APLICACION</td><td style="font-weight:bold;">FECHA DE REVACUNACION</td><td style="font-weight:bold;">LOTE VACUNACION</td></tr>
-                    <tr><td>SEXTUPLE</td><td>${hosp.anesVacS||'*'}</td><td>*</td><td>*</td></tr>
-                    <tr><td>RABIA</td><td>${hosp.anesVacR||'*'}</td><td>*</td><td>*</td></tr>
-                    <tr><td>BORDETELLA</td><td>${hosp.anesVacB||'*'}</td><td>*</td><td>*</td></tr>
-                    <tr><td>GIARDIA</td><td>${hosp.anesVacG||'*'}</td><td>*</td><td>*</td></tr>
-                    <tr><td>DESPARASITACION INTERNA</td><td>${hosp.anesVacDI||'*'}</td><td>*</td><td>*</td></tr>
-                    <tr><td>DESPARASITACION EXTERNA</td><td>${hosp.anesVacDE||'*'}</td><td>*</td><td>*</td></tr>
-                </table>
-                
                 <div class="cuerpo-texto">
-                    <p>El paciente se someterá al siguiente procedimiento:</p>
-                    <p style="margin-left: 20px;">- Procedimiento Anestésico [ <strong>${hosp.anesProcA}</strong> ]</p>
-                    <p style="margin-left: 20px;">- Procedimiento Quirúrgico [ <strong>${hosp.anesProcQ}</strong> ]</p>
-                    
-                    <p><strong>I. ANTES DE LA ANESTESIA Y CIRUGIA</strong></p>
-                    <p>Entiendo que para llevar a cabo el procedimiento de cirugía y/o de diagnóstico mi mascota será sujeta a un proceso anestésico; por lo que comprendo perfectamente que existen riesgos de lesión o muerte para todo paciente sujeto a anestesia, cirugía y procedimientos de diagnóstico.</p>
-                    <p>Comprendo que la administración de sueros, medicamentos anestésicos, analgésicos, antibióticos y cualquier otro medicamento involucrado en los procedimientos anestésicos, quirúrgico y diagnóstico tiene la capacidad de producir reacciones alérgicas en mi mascota que pueden llegar a ser graves; para lo cual en caso de presentarse, autorizo plenamente al equipo médico a tomar acción para contrarrestar estos efectos indeseados y me comprometo a cubrir los gastos que de ahí se generen.</p>
-                    <p>Comprendo que por la seguridad de los procedimientos tanto anestésicos como quirúrgicos es necesario que se le realicen a mi mascota las pruebas prequirúrgicas necesarias, las cuales ayudaran a encontrar condiciones que puedan complicar los procedimientos anestésicos, diagnósticos y quirúrgicos; estas pruebas serán indicadas por el médico a cargo y deberá cubrirse su costo total.</p>
-                </div></div>
-                <div class="receta-print" style="page-break-before: always;"><div class="cuerpo-texto">
-                    <p>Comprendo que para la administración de la anestesia a mi mascota será necesario depilar o rasurar diversas partes de su cuerpo, con el fin de lograr un procedimiento aséptico.</p>
-                    <p>Comprendo según me lo ha mencionado el médico encargado de mi mascota, que existen diferentes tipos de anestesias, para lo cual se diseñará un plan anestésico personalizado con las características que requiera mi mascota, el tipo de procedimiento y la enfermedad que padece actualmente, siendo más seguro para ella.</p>
-                    
-                    <br><p><strong>II. DURANTE EL PROCEDIMIENTO ANESTÉSICO, DIAGNOSTICO Y/O QUIRÚRGICO</strong></p>
-                    <p>Comprendo que durante el procedimiento mi mascota será manejada por el equipo médico y bajo ninguna circunstancia se me permitirá el acceso a las áreas de trabajo sin previa autorización.</p>
-                    <p>Comprendo que si durante los procedimientos se presentara algún inconveniente con la salud de mi mascota, en caso de ser factible los médicos a cargo se comunicarán conmigo para dar notificación de la situación.</p>
-                    <p>Entiendo que se requiere de la programación de cualquier procedimiento asignado por el médico y podrán ser sujetos a cambio sin previo aviso, debido a circunstancias propias de los pacientes.</p>
-                    
-                    <br><p><strong>III. POSTERIOR A LA ANESTESIA Y CIRUGÍA</strong></p>
-                    <p>Entiendo según me lo ha explicado el médico que después de cualquier anestesia ya sea general, regional o local pueden aparecer diferentes signos tales como depresión respiratoria y/o dificultad respiratoria, tos, hipotermia, temblores, hipertensión, hipotensión, taquicardia, agitación, estados de conciencia alterados, vómito, náuseas, dificultad para caminar, falta de sensibilidad cutánea en diversas regiones, seromas, hematomas, decoloración en la piel, entre otras, consecuencia de la respuesta individual de mi mascota y su tolerancia a los anestésicos.</p>
-                    <p>Entiendo que el alta hospitalaria de mi mascota deberá ser autorizada por el médico que lleva su caso, y esta dependerá de la recuperación de sus procedimientos tanto anestésicos como quirúrgicos así como de su condición de salud y respuesta a procedimientos médicos. En caso de querer llevarme a mi mascota antes de la indicación del médico será bajo mi absoluta responsabilidad y cualquier problema o complicación que mi mascota presente será de igual manera responsabilidad mía.</p>
-                    <p>Acepto de antemano que pagaré la totalidad de la cuenta generada durante la estancia de mi mascota en <strong>VETGRU</strong> HOSPITAL VETERINARIO por todo procedimiento realizado en este, antes de llevármelo a casa ya sea por indicación del médico o por decisión propia (en caso de no liquidar la cuenta en un lapso de una semana, doy autorización a <strong>VETGRU</strong> a dar en adopción a mi mascota para que tenga una mejor familia).</p>
-                    <p>⭐ Comprendo que <strong>VETGRU</strong> HOSPITAL VETERINARIO no forma parte de la tienda, por lo tanto deslindo de toda responsabilidad a la tienda Petco.</p>
-                    <p>⭐ He leído y entendido todo lo anterior, aceptando términos y condiciones expuestas en este documento.</p>
-                </div>
-                <div class="firmas-area" style="margin-top: 50px;">
-                    <div class="firma-bloque">${htmlFirma}<div class="firma-linea">NOMBRE, FIRMA DEL PROPIETARIO</div></div>
-                </div></div>`;
-            } else { htmlFinal = `<div class="receta-print">${cabecera}<h2>REGISTRO INTERNO</h2><p style="text-align:center;">Solo consulta interna.</p></div>`; }
-            
-            if(isPreview) { let b = document.getElementById('modal-cuerpo'); if(b) b.innerHTML = htmlFinal; } 
-            else { let i = document.getElementById('zona-impresion'); if(i) i.innerHTML = htmlFinal; setTimeout(()=>window.print(), 500); }
-        };
-
-        window.resizeCanvases = function() {
-            let cv = document.getElementById('canvas-cliente');
-            if(cv) { let pW = cv.parentElement.clientWidth; cv.width = pW ? pW - 4 : 250; }
-        };
-        
-        window.initFirmas = function() {
-            let cv = document.getElementById('canvas-cliente'); 
-            if(!cv) return; 
-            let cx = cv.getContext('2d');
-            let down = (e) => { e.preventDefault(); isDrawing = true; ctxActivo = cx; cx.beginPath(); const rect = cv.getBoundingClientRect(); const x = e.touches ? e.touches[0].clientX : e.clientX; const y = e.touches ? e.touches[0].clientY : e.clientY; cx.moveTo(x - rect.left, y - rect.top); firmaCapturada = true; };
-            let move = (e) => { e.preventDefault(); if(!isDrawing || ctxActivo !== cx) return; const rect = cv.getBoundingClientRect(); const x = e.touches ? e.touches[0].clientX : e.clientX; const y = e.touches ? e.touches[0].clientY : e.clientY; cx.lineWidth = 3; cx.lineCap = 'round'; cx.strokeStyle = '#000'; cx.lineTo(x - rect.left, y - rect.top); cx.stroke(); };
-            let up = () => { isDrawing = false; ctxActivo = null; };
-            cv.addEventListener('mousedown', down); cv.addEventListener('touchstart', down, {passive:false}); cv.addEventListener('mousemove', move); cv.addEventListener('touchmove', move, {passive:false}); cv.addEventListener('mouseup', up); cv.addEventListener('touchend', up); cv.addEventListener('mouseout', up);
-        };
-        
-        window.limpiarFirma = function(id) { let cv = document.getElementById('canvas-'+id); if(cv) cv.getContext('2d').clearRect(0,0,cv.width,cv.height); firmaCapturada = false; };
-
-        // ================== 19.- JS: VISTAS AGRUPADAS Y REPORTE MEDICAMENTOS ================== 
-        window.abrirVistaAgrupada = function(tipo, filtro='dia') { 
-            window.tipoVistaAgrupada = tipo;
-            window.filtroActivoAgrupado = filtro;
-            window.cambiarPantalla('pantalla-menu', 'pantalla-vista-agrupada'); 
-            
-            document.querySelectorAll('#pantalla-vista-agrupada .btn-filtro').forEach(b=>b.classList.remove('activo')); 
-            let fd = document.getElementById(`filtro-agrupado-${filtro}`); if(fd) fd.classList.add('activo');
-            
-            let titulo = document.getElementById('titulo-vista-agrupada');
-            let txtBuscar = document.getElementById('buscador-agrupado');
-            let panelResumen = document.getElementById('resumen-agrupado');
-            let listaDesglose = document.getElementById('lista-agrupada');
-            let subtitulo = document.getElementById('subtitulo-lista-agrupada');
-            let btnExcel = document.getElementById('btn-exportar-excel');
-            
-            txtBuscar.placeholder = "Buscar Dueño/Paciente/Tel...";
-            if(btnExcel) btnExcel.classList.add('oculto'); 
-            
-            if(tipo === 'caja') {
-                titulo.innerText = "💰 Corte de Caja General";
-                txtBuscar.classList.add('oculto');
-                panelResumen.classList.remove('oculto');
-                subtitulo.innerText = "Desglose por Cajero / Médico:";
-            } else if(tipo === 'ventas') {
-                titulo.innerText = "📋 Historial de Ventas / Hosp";
-                txtBuscar.classList.remove('oculto');
-                panelResumen.classList.remove('oculto');
-                subtitulo.innerText = "Desglose de Movimientos por Cajero:";
-            } else if(tipo === 'expediente') {
-                titulo.innerText = "🗂️ Expediente Clínico";
-                txtBuscar.classList.remove('oculto');
-                panelResumen.classList.add('oculto'); 
-                subtitulo.innerText = "Registros Clínicos por Médico Atendente:";
-            } else if(tipo === 'formatos') {
-                titulo.innerText = "📄 Historial de Formatos";
-                txtBuscar.classList.remove('oculto');
-                panelResumen.classList.add('oculto'); 
-                subtitulo.innerText = "Formatos Llenados por Médico Atendente:";
-            } else if(tipo === 'medicamentos') {
-                titulo.innerText = "📊 Reporte de Productos";
-                txtBuscar.classList.remove('oculto');
-                txtBuscar.placeholder = "Buscar Producto o Doctor...";
-                panelResumen.classList.add('oculto'); 
-                subtitulo.innerText = "Medicamentos y Servicios Vendidos (Más populares):";
-                if(btnExcel) btnExcel.classList.remove('oculto'); 
+                    <p><strong>MANEJO MÉDICO AUTORIZADO:</strong> ${d.manejoMedico || 'Tratamiento integral hospitalario según criterio médico.'}</p>
+                    <p>Por medio de la presente, en mi carácter de propietario/responsable del paciente arriba descrito, autorizo al personal médico de <strong>CLÍNICA VETERINARIA VETGRU</strong> para realizar los procedimientos diagnósticos, terapéuticos, administración de fármacos y hospitalización necesarios para el restablecimiento de su salud.</p>
+                    <p>Declaro haber sido informado sobre el estado clínico actual, pronóstico reservado en su caso, y los riesgos inherentes a la patología y tratamientos médicos, deslindando de responsabilidad civil o penal a la clínica y a su personal médico por complicaciones propias de la enfermedad.</p>
+                </div>`;
+            } else if(reg.formatoLegal === 'CONTRATO DE PENSIÓN') {
+                cuerpoExtra = `
+                <table class="tabla-datos">
+                    <tr><td class="bg-gris">Domicilio:</td><td colspan="3">${d.penDomicilio || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Tel. Emergencia:</td><td>${d.penTelEmergencia || 'N/A'}</td><td class="bg-gris">Costo/Día:</td><td>$${d.penCosto || '0.00'}</td></tr>
+                    <tr><td class="bg-gris">Entrada:</td><td>${d.penEntrada || 'N/A'} (${d.penHoraRecepcion || ''})</td><td class="bg-gris">Salida:</td><td>${d.penSalida || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Alimento:</td><td>${d.penMarca || 'N/A'} (${d.penCantidad || ''})</td><td class="bg-gris">Horario:</td><td>${d.penHorario || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Alergias:</td><td>${d.penAlergias || 'Ninguna'}</td><td class="bg-gris">Sin comida:</td><td>${d.penSinComida || 'N/A'}</td></tr>
+                </table>
+                <div class="cuerpo-texto">
+                    <p><strong>CUIDADOS ESPECIALES / MEDICACIÓN:</strong> ${d.penCuidados || 'Ninguno'}</p>
+                    <p>El propietario declara que su mascota cuenta con esquema de vacunación y desparasitación vigente y se encuentra libre de ectoparásitos. En caso de emergencia médica durante su estancia, se autoriza a VETGRU a brindar atención veterinaria inmediata con cargo al propietario.</p>
+                </div>`;
+            } else if(reg.formatoLegal === 'AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO') {
+                let procs = [];
+                if(d.anesProcAnestesico) procs.push("PROCEDIMIENTO ANESTÉSICO");
+                if(d.anesProcQuirurgico) procs.push("PROCEDIMIENTO QUIRÚRGICO");
+                cuerpoExtra = `
+                <table class="tabla-datos">
+                    <tr><td class="bg-gris">Dirección:</td><td colspan="3">${d.anesCalle || ''} #${d.anesNumero || ''}, Col. ${d.anesColonia || ''}</td></tr>
+                    <tr><td class="bg-gris">Color:</td><td>${d.anesColor || 'N/A'}</td><td class="bg-gris">Correo:</td><td>${d.anesCorreo || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Procedimiento:</td><td colspan="3"><strong>${procs.join(' Y ') || 'ANESTÉSICO / QUIRÚRGICO'}</strong></td></tr>
+                </table>
+                <div class="cuerpo-texto">
+                    <p>Autorizo expresamente la aplicación de anestesia general/local y la realización del procedimiento quirúrgico indicado para mi mascota. Comprendo que todo acto anestésico y quirúrgico conlleva riesgos biológicos imprevisibles (reacciones adversas, paro cardiorrespiratorio, complicaciones postoperatorias) que me han sido explicados claramente.</p>
+                </div>`;
+            } else if(reg.formatoLegal === 'ALTA MÉDICA') {
+                cuerpoExtra = `
+                <table class="tabla-datos">
+                    <tr><td class="bg-gris">Fecha de Egreso:</td><td>${d.altaMedFecha || reg.fechaTexto}</td><td class="bg-gris">Médico Responsable:</td><td>${reg.doctor}</td></tr>
+                </table>
+                <div class="cuerpo-texto">
+                    <p>Por medio del presente documento se hace constar el <strong>ALTA MÉDICA HOSPITALARIA</strong> del paciente arriba señalado. El propietario recibe indicaciones médicas y receta para continuar tratamiento en casa, comprometiéndose a seguir estrictamente las dosis, horarios y acudir a revisión en la fecha indicada.</p>
+                </div>`;
+            } else if(reg.formatoLegal === 'ALTA VOLUNTARIA') {
+                cuerpoExtra = `
+                <table class="tabla-datos">
+                    <tr><td class="bg-gris">Fecha Ingreso:</td><td>${d.altaFIngreso || 'N/A'}</td><td class="bg-gris">Fecha Egreso:</td><td>${d.altaFEgreso || 'N/A'}</td></tr>
+                    <tr><td class="bg-gris">Dx Ingreso:</td><td>${d.altaDxIngreso || 'N/A'}</td><td class="bg-gris">Dx Egreso:</td><td>${d.altaDxEgreso || 'N/A'}</td></tr>
+                </table>
+                <div class="cuerpo-texto">
+                    <p><strong>MOTIVO DE ALTA VOLUNTARIA:</strong> ${d.altaMotivo || 'Decisión propia del propietario.'}</p>
+                    <p>Manifiesto que retiro a mi mascota de las instalaciones de <strong>CLÍNICA VETERINARIA VETGRU</strong> bajo mi absoluta y entera responsabilidad, aún en contra de la recomendación médica de continuar con su hospitalización y tratamiento, liberando de toda responsabilidad legal o médica a la clínica por el deterioro de su salud o fallecimiento posterior.</p>
+                </div>`;
+            } else if(reg.formatoLegal === 'SALIDA DE PENSIÓN') {
+                cuerpoExtra = `
+                <div class="cuerpo-texto">
+                    <p>Con fecha <strong>${reg.fechaTexto}</strong>, recibo de entera conformidad a mi mascota <strong>${reg.paciente}</strong> tras concluir su estancia en el servicio de pensión de <strong>CLÍNICA VETERINARIA VETGRU</strong>, verificando que se encuentra en óptimas condiciones físicas y de higiene.</p>
+                </div>`;
             }
-            
-            listaDesglose.innerHTML='<div style="text-align:center; padding:40px;">⏳ Cargando datos...</div>'; 
-            window.ultimoResumenMedicamentos = null;
-            window.obtenerDatosAgrupados();
+
+            return `
+            <div class="receta-print">
+                <div class="cabecera">
+                    <div><strong style="font-size:16px; color:#0caeb9;">🐾 CLÍNICA VETERINARIA VETGRU</strong><br><span style="font-size:10px;">Atención Médica, Cirugía y Hospitalización 24h</span></div>
+                    <div class="datos-clinica">Tel: 844-227-5808<br>Fecha: ${reg.fechaTexto}</div>
+                </div>
+                <h2>${reg.formatoLegal}</h2>
+                <table class="tabla-datos">
+                    <tr><td class="bg-gris">Propietario:</td><td>${reg.dueno}</td><td class="bg-gris">Teléfono:</td><td>${reg.telefono}</td></tr>
+                    <tr><td class="bg-gris">Paciente:</td><td>${reg.paciente}</td><td class="bg-gris">Raza / Edad:</td><td>${reg.raza} / ${reg.edad}</td></tr>
+                    <tr><td class="bg-gris">Sexo:</td><td>${reg.sexo || 'N/A'}</td><td class="bg-gris">Peso:</td><td>${reg.peso ? reg.peso + ' kg' : 'N/A'}</td></tr>
+                </table>
+                ${cuerpoExtra}
+                <div class="firmas-area">
+                    <div class="firma-bloque">
+                        ${reg.firmaCliente ? `<img src="${reg.firmaCliente}" alt="Firma">` : '<div style="height:55px;"></div>'}
+                        <div class="firma-linea">Nombre y Firma del Propietario: ${reg.dueno}</div>
+                    </div>
+                </div>
+            </div>`;
         };
 
-        window.cambiarFiltroAgrupado = function(f) {
-            window.filtroActivoAgrupado = f;
-            document.querySelectorAll('#pantalla-vista-agrupada .btn-filtro').forEach(b=>b.classList.remove('activo')); 
-            let fd = document.getElementById(`filtro-agrupado-${f}`); if(fd) fd.classList.add('activo');
-            window.obtenerDatosAgrupados();
+        window.abrirLecturaYFirma = function() {
+            const reg = window.recopilarDatosFormato();
+            if(!reg.formatoLegal) return alert("⚠️ Selecciona un formato legal primero.");
+            document.getElementById('modal-cuerpo').innerHTML = window.construirHTMLFormatoLegal(reg);
+            document.getElementById('modal-lectura').classList.remove('oculto');
         };
 
-        window.filtrarBusquedaAgrupada = function() { window.obtenerDatosAgrupados(); };
+        window.abrirOpcionesGuardado = function() {
+            const reg = window.recopilarDatosFormato();
+            if(!reg.dueno || !reg.paciente || !reg.formatoLegal) {
+                return alert("⚠️ Completa los campos obligatorios (Propietario, Paciente y Formato Legal).");
+            }
+            document.getElementById('modal-opciones-guardar').classList.remove('oculto');
+        };
 
-        window.obtenerDatosAgrupados = function() {
-            let p = window.filtroActivoAgrupado;
-            let tipo = window.tipoVistaAgrupada;
-            let limIn=0, limOut=Date.now(); 
-            let selM = document.getElementById('filtro-agrupado-mes-exacto'); 
+        window.procesarHospitalizacion = async function(accion) {
+            if(guardandoBloqueo) return;
+            const reg = window.recopilarDatosFormato();
+            document.getElementById('modal-opciones-guardar').classList.add('oculto');
+
+            guardandoBloqueo = true;
+            try {
+                await window.db.collection("Historial_Hospitalizacion").add(reg);
+                if(accion === 'hoja') {
+                    let z = document.getElementById('zona-impresion');
+                    if(z) z.innerHTML = window.construirHTMLFormatoLegal(reg);
+                    setTimeout(() => window.print(), 400);
+                } else {
+                    alert("✅ Formato guardado en el historial clínico.");
+                }
+                window.cancelarVolver();
+            } catch(e) {
+                alert("Error al guardar formato: " + e.message);
+            } finally {
+                guardandoBloqueo = false;
+            }
+        };
+
+        // ================== 19.- JS: REPORTES AGRUPADOS, CAJA Y EXPEDIENTE ================== 
+        window.abrirVistaAgrupada = function(tipo) {
+            window.tipoVistaAgrupada = tipo;
+            window.cambiarPantalla('pantalla-menu', 'pantalla-vista-agrupada');
             
-            if(p==='dia'){limIn=new Date().setHours(0,0,0,0);}
-            else if(p==='ayer'){limIn=new Date().setHours(0,0,0,0)-86400000; limOut=new Date().setHours(0,0,0,0)-1;}
-            else if(p==='semana'){limIn=Date.now()-604800000;}
-            else if(p==='mes'){limIn=new Date(new Date().getFullYear(), new Date().getMonth(), 1).getTime(); limOut=new Date(new Date().getFullYear(), new Date().getMonth()+1, 0, 23, 59, 59).getTime();}
-            else if(p==='mes-exacto'&&selM&&selM.value){let [y,m]=selM.value.split('-'); limIn=new Date(y,m-1,1).getTime(); limOut=new Date(y,m,0,23,59,59).getTime();} 
+            const titulos = {
+                'caja': '💵 Corte de Caja e Ingresos',
+                'ventas': '📋 Historial de Ventas y Cobros',
+                'expediente': '🗂️ Expediente Clínico Unificado',
+                'formatos': '📄 Historial de Formatos Legales',
+                'medicamentos': '📊 Reporte de Productos y Servicios Vendidos'
+            };
+            document.getElementById('titulo-vista-agrupada').innerText = titulos[tipo] || 'Reporte';
+            document.getElementById('buscador-agrupado').value = '';
 
-            let term = window.normalizarTexto(document.getElementById('buscador-agrupado')?.value || "");
+            let resBox = document.getElementById('resumen-agrupado');
+            let btnExcel = document.getElementById('btn-exportar-excel');
+            if(tipo === 'caja') {
+                resBox?.classList.remove('oculto');
+                btnExcel?.classList.remove('oculto');
+            } else {
+                resBox?.classList.add('oculto');
+                if(tipo === 'medicamentos') btnExcel?.classList.remove('oculto');
+                else btnExcel?.classList.add('oculto');
+            }
 
-            Promise.all([window.db.collection("Historial_Cobros").get(), window.db.collection("Historial_Hospitalizacion").get()]).then(([cobros, hosp])=>{ 
-                let resumen={}, grT=0, grD=0, grDev=0; 
-                let globalMetodos = {};
-                let resumenMed = {}; 
-                
-                let processDoc = (doc, tReg) => {
-                    const d = doc.data(); d.id = doc.id; d.coleccion = tReg === 'cobro' ? "Historial_Cobros" : "Historial_Hospitalizacion"; d.tipoRegistro = tReg;
-                    let ts = d.timestamp || 0;
-                    
-                    if(ts >= limIn && ts <= limOut){ 
-                        let u = d.atendio || d.doctor || 'Cajero Desconocido'; 
-                        
-                        if(tipo === 'medicamentos' && tReg === 'cobro' && Array.isArray(d.articulos)) {
-                            let isDev = (parseFloat(d.totalCobrado)||0) < 0 || (d.paciente && d.paciente.includes("REEMBOLSO"));
-                            let mult = isDev ? -1 : 1;
-                            
-                            d.articulos.forEach(art => {
-                                let nArt = art.nombre || 'Desconocido';
-                                
-                                if(term !== "" && !window.normalizarTexto(nArt).includes(term) && !window.normalizarTexto(u).includes(term)) return;
-                                
-                                if(!resumenMed[nArt]) resumenMed[nArt] = { cantidad: 0, total: 0, doctores: {} };
-                                if(!resumenMed[nArt].doctores[u]) resumenMed[nArt].doctores[u] = 0;
-                                
-                                resumenMed[nArt].cantidad += (art.cantidad * mult);
-                                resumenMed[nArt].total += (art.total * mult);
-                                resumenMed[nArt].doctores[u] += (art.cantidad * mult);
-                            });
-                            return; 
-                        }
-                        
-                        if((tipo === 'ventas' || tipo === 'expediente' || tipo === 'formatos') && term !== "") {
-                            let tx = (d.paciente||'') + ' ' + (d.dueno||'') + ' ' + (d.telefono||'');
-                            if(!window.normalizarTexto(tx).includes(term)) return;
-                        }
-                        
-                        if(!resumen[u]) resumen[u]={metodos:{}, total:0, devoluciones:0, descuentos:0, tickets:[]}; 
-                        resumen[u].tickets.push(d); 
-                        
-                        if(tReg === 'cobro') {
-                            let pgs = d.pagos || [{metodo: d.metodoPago || 'Efectivo', monto: parseFloat(d.totalCobrado)||0}]; 
-                            let totVenta = parseFloat(d.totalCobrado)||0; 
-                            
-                            if(totVenta<0 || (d.paciente && d.paciente.includes("REEMBOLSO"))) { 
-                                if(p==='dia'||p==='ayer'){let devAmt = Math.abs(totVenta); grDev += devAmt; resumen[u].devoluciones += devAmt; grT -= devAmt;} 
-                            } else { 
-                                grT += totVenta; 
-                                pgs.forEach(p=>{
-                                    let m=p.metodo;let a=parseFloat(p.monto)||0; 
-                                    if(a>=0){
-                                        if(!resumen[u].metodos[m])resumen[u].metodos[m]=0; 
-                                        resumen[u].metodos[m]+=a; 
-                                        resumen[u].total+=a;
-                                        
-                                        if(!globalMetodos[m]) globalMetodos[m] = 0;
-                                        globalMetodos[m] += a;
-                                    } 
-                                }); 
-                            } 
-                            grD+=(parseFloat(d.valorDescuento)||0);
-                            resumen[u].descuentos += (parseFloat(d.valorDescuento)||0);
-                        }
-                    }
-                };
+            window.cambiarFiltroAgrupado('dia');
+        };
 
-                if(tipo === 'caja' || tipo === 'ventas' || tipo === 'medicamentos') cobros.forEach(doc => processDoc(doc, 'cobro'));
-                if(tipo === 'ventas' || tipo === 'expediente' || tipo === 'formatos') hosp.forEach(doc => processDoc(doc, 'hospitalizacion'));
-                
-                if(tipo === 'medicamentos') {
-                    let ht = '';
-                    let arrMed = Object.keys(resumenMed).map(k => ({nombre: k, ...resumenMed[k]}));
-                    arrMed.sort((a,b) => b.cantidad - a.cantidad); 
-                    
-                    window.ultimoResumenMedicamentos = arrMed; 
-                    
-                    arrMed.forEach(med => {
-                        if(med.cantidad === 0 && med.total === 0) return; 
-                        ht += `<div class="tarjeta-info" style="border-left:4px solid #198754; margin-bottom:10px;">
-                            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; padding-bottom:5px; margin-bottom:5px;">
-                                <strong style="font-size:1.1em; color:#198754;">💊 ${med.nombre}</strong>
-                                <span style="font-size:1.1em; font-weight:bold;">${Math.round(med.cantidad*100)/100} u.</span>
-                            </div>
-                            <div style="font-size:0.9em; color:#555; margin-bottom:5px;"><strong>Ingreso Generado:</strong> $${med.total.toFixed(2)}</div>
-                            <div style="font-size:0.85em; color:#666;"><strong>Vendido por:</strong> `;
-                        
-                        let docs = [];
-                        for(let doc in med.doctores) {
-                            if(med.doctores[doc] !== 0) docs.push(`${doc} (${Math.round(med.doctores[doc]*100)/100} u)`);
-                        }
-                        ht += docs.join(', ') + `</div></div>`;
+        window.cambiarFiltroAgrupado = function(filtro) {
+            window.filtroActivoAgrupado = filtro;
+            document.querySelectorAll('#pantalla-vista-agrupada .btn-filtro').forEach(b => b.classList.remove('activo'));
+            let btnMap = { 'dia': 'filtro-agrupado-dia', 'ayer': 'filtro-agrupado-ayer', 'semana': 'filtro-agrupado-semana', 'mes': 'filtro-agrupado-mes' };
+            if(btnMap[filtro]) document.getElementById(btnMap[filtro])?.classList.add('activo');
+            window.cargarDatosAgrupados();
+        };
+
+        window.obtenerRangoFechas = function(filtro) {
+            const ahora = new Date();
+            let inicio = 0, fin = Date.now() + 86400000;
+
+            if(filtro === 'dia') {
+                inicio = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate(), 0, 0, 0).getTime();
+            } else if(filtro === 'ayer') {
+                inicio = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate() - 1, 0, 0, 0).getTime();
+                fin = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate(), 0, 0, 0).getTime();
+            } else if(filtro === 'semana') {
+                inicio = Date.now() - (7 * 24 * 60 * 60 * 1000);
+            } else if(filtro === 'mes') {
+                inicio = new Date(ahora.getFullYear(), ahora.getMonth(), 1, 0, 0, 0).getTime();
+            } else if(filtro === 'mes-exacto') {
+                let val = document.getElementById('filtro-agrupado-mes-exacto')?.value;
+                if(val) {
+                    let [y, m] = val.split('-').map(Number);
+                    inicio = new Date(y, m - 1, 1, 0, 0, 0).getTime();
+                    fin = new Date(y, m, 1, 0, 0, 0).getTime();
+                }
+            }
+            return { inicio, fin };
+        };
+
+        window.cargarDatosAgrupados = async function() {
+            const listaDiv = document.getElementById('lista-agrupada');
+            if(!listaDiv) return;
+            listaDiv.innerHTML = '<div style="text-align:center; padding:30px;">⏳ Cargando registros...</div>';
+
+            const { inicio, fin } = window.obtenerRangoFechas(window.filtroActivoAgrupado);
+            const tipo = window.tipoVistaAgrupada;
+
+            try {
+                datosExpediente = [];
+
+                if(tipo === 'formatos') {
+                    const snap = await window.db.collection("Historial_Hospitalizacion")
+                        .where("timestamp", ">=", inicio)
+                        .where("timestamp", "<", fin)
+                        .orderBy("timestamp", "desc").get();
+                    snap.forEach(doc => {
+                        let d = doc.data(); d.id = doc.id; d._origen = 'formato';
+                        datosExpediente.push(d);
                     });
-                    
-                    document.getElementById('lista-agrupada').innerHTML = ht || '<p style="text-align:center; color:#888;">No hay productos vendidos en este periodo.</p>';
-                    return; 
+                } else if(tipo === 'expediente') {
+                    const [snapC, snapH] = await Promise.all([
+                        window.db.collection("Historial_Cobros").where("timestamp", ">=", inicio).where("timestamp", "<", fin).get(),
+                        window.db.collection("Historial_Hospitalizacion").where("timestamp", ">=", inicio).where("timestamp", "<", fin).get()
+                    ]);
+                    snapC.forEach(doc => { let d = doc.data(); d.id = doc.id; d._origen = 'venta'; datosExpediente.push(d); });
+                    snapH.forEach(doc => { let d = doc.data(); d.id = doc.id; d._origen = 'formato'; datosExpediente.push(d); });
+                    datosExpediente.sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+                } else {
+                    const snap = await window.db.collection("Historial_Cobros")
+                        .where("timestamp", ">=", inicio)
+                        .where("timestamp", "<", fin)
+                        .orderBy("timestamp", "desc").get();
+                    snap.forEach(doc => {
+                        let d = doc.data(); d.id = doc.id; d._origen = 'venta';
+                        datosExpediente.push(d);
+                    });
                 }
 
-                window.ultimoResumenAgrupado = resumen; 
-                
-                if(tipo === 'caja' || tipo === 'ventas') {
-                    let cgt = document.getElementById('agrupado-gran-total'); if(cgt) cgt.innerText=grT.toFixed(2); 
-                    let cgd = document.getElementById('agrupado-gran-descuento'); if(cgd) cgd.innerText=grD.toFixed(2); 
-                    let cgdv = document.getElementById('agrupado-gran-devoluciones'); if(cgdv) cgdv.innerText=grDev.toFixed(2); 
-                    
-                    let htmlGlobalMetodos = '';
-                    for(let gm in globalMetodos) {
-                        htmlGlobalMetodos += `<div style="background:rgba(255,255,255,0.15);padding:4px 12px;border-radius:15px; font-weight:bold;">${gm}: $${globalMetodos[gm].toFixed(2)}</div>`;
-                    }
-                    let contGlobal = document.getElementById('caja-desglose-metodos-global');
-                    if(contGlobal) contGlobal.innerHTML = htmlGlobalMetodos;
+                window.filtrarBusquedaAgrupada();
+            } catch(e) {
+                listaDiv.innerHTML = `<p style="color:red; text-align:center;">Error al cargar datos: ${e.message}</p>`;
+            }
+        };
 
-                    let htmlDescUsuarios = '';
-                    for(let usr in resumen) {
-                        if(resumen[usr].descuentos > 0) {
-                            htmlDescUsuarios += `<div style="background:#fff3cd; color:#856404; padding:5px 15px; border-radius:20px; font-size:0.95em; font-weight:bold; box-shadow:0 2px 4px rgba(0,0,0,0.1);">👤 ${usr}: -$${resumen[usr].descuentos.toFixed(2)}</div>`;
-                        }
+        window.filtrarBusquedaAgrupada = function() {
+            const listaDiv = document.getElementById('lista-agrupada');
+            if(!listaDiv) return;
+            const q = window.normalizarTexto(document.getElementById('buscador-agrupado')?.value || '');
+            const tipo = window.tipoVistaAgrupada;
+
+            let filtrados = datosExpediente.filter(item => {
+                if(!q) return true;
+                let textoItem = window.normalizarTexto(
+                    `${item.paciente || ''} ${item.dueno || ''} ${item.atendio || ''} ${item.doctor || ''} ${item.formatoLegal || ''} ${(item.articulos || []).map(a => a.nombre).join(' ')}`
+                );
+                return textoItem.includes(q);
+            });
+
+            if(tipo === 'caja') {
+                let totalNeto = 0, totalDesc = 0, totalDev = 0;
+                let porMetodo = { 'Efectivo': 0, 'Tarjeta Débito': 0, 'Tarjeta Crédito': 0, 'Transferencia': 0 };
+                let porUsuario = {};
+
+                filtrados.forEach(v => {
+                    let cobrado = Number(v.totalCobrado || 0);
+                    let desc = Number(v.valorDescuento || 0);
+                    if(cobrado < 0) {
+                        totalDev += Math.abs(cobrado);
+                    } else {
+                        totalNeto += cobrado;
+                        totalDesc += desc;
                     }
-                    let contDescUsuarios = document.getElementById('caja-desglose-descuentos-usuarios');
-                    if(contDescUsuarios) contDescUsuarios.innerHTML = htmlDescUsuarios;
+
+                    let usr = v.atendio || 'Sin asignar';
+                    if(!porUsuario[usr]) porUsuario[usr] = { total: 0, count: 0 };
+                    porUsuario[usr].total += cobrado;
+                    porUsuario[usr].count += 1;
+
+                    if(v.pagos && Array.isArray(v.pagos)) {
+                        v.pagos.forEach(p => {
+                            let met = p.metodo || 'Efectivo';
+                            porMetodo[met] = (porMetodo[met] || 0) + Number(p.monto || 0);
+                        });
+                    } else {
+                        let met = v.metodoPago || 'Efectivo';
+                        porMetodo[met] = (porMetodo[met] || 0) + cobrado;
+                    }
+                });
+
+                let ingresoReal = totalNeto - totalDev;
+                document.getElementById('agrupado-gran-total').innerText = ingresoReal.toFixed(2);
+                document.getElementById('agrupado-gran-descuento').innerText = totalDesc.toFixed(2);
+                document.getElementById('agrupado-gran-devoluciones').innerText = totalDev.toFixed(2);
+
+                let cajaMet = document.getElementById('caja-desglose-metodos-global');
+                if(cajaMet) {
+                    cajaMet.innerHTML = Object.entries(porMetodo).map(([m, val]) => `<span style="background:rgba(255,255,255,0.2); padding:5px 12px; border-radius:12px;">${m}: <strong>$${val.toFixed(2)}</strong></span>`).join('');
                 }
 
-                let ht=''; 
-                for(let usr in resumen){ 
-                    if(resumen[usr].tickets.length === 0) continue;
-                    resumen[usr].tickets.sort((a,b)=>(b.timestamp||0)-(a.timestamp||0));
-                    
-                    ht+=`<div class="tarjeta-info tarjeta-info-click" style="border-left:4px solid #0caeb9; cursor:pointer; margin-bottom:10px;" onclick="window.abrirModalDesgloseUsuario('${usr}')">
-                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:${(tipo==='expediente'||tipo==='formatos')?'0':'10px'}; gap:10px; flex-wrap:wrap;">
-                            <strong style="font-size:1.2em;color:#0caeb9;">👨‍⚕️ ${usr}</strong>
-                            <span style="font-size:0.8em; background:#e0f7fa; color:#0caeb9; padding:4px 8px; border-radius:10px;">Ver detalle ▼</span>
-                        </div>`; 
-                    
-                    if(tipo === 'caja' || tipo === 'ventas') {
-                        for(let met in resumen[usr].metodos){ 
-                            let mM=resumen[usr].metodos[met]; 
-                            ht+=`<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #eee;padding:5px 0"><span>${met}</span><strong style="color:${mM<0?'#dc3545':'#333'}">$${Number(mM||0).toFixed(2)}</strong></div>`; 
-                        } 
-                        if(resumen[usr].devoluciones > 0) { 
-                            ht+=`<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #eee;padding:5px 0;color:#dc3545;"><span>Devoluciones</span><strong>-$${Number(resumen[usr].devoluciones||0).toFixed(2)}</strong></div>`; 
-                        } 
-                        if(resumen[usr].descuentos > 0) { 
-                            ht+=`<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #eee;padding:5px 0;color:#d39e00;"><span>Descuentos Otorgados</span><strong>-$${Number(resumen[usr].descuentos||0).toFixed(2)}</strong></div>`; 
-                        } 
-                        let cT = resumen[usr].total - resumen[usr].devoluciones; 
-                        ht+=`<div style="display:flex;justify-content:space-between;margin-top:10px;font-size:1.1em;color:${cT<0?'#dc3545':'#198754'}"><span>Total Neto Vendido:</span><strong>$${Number(cT||0).toFixed(2)}</strong></div>`; 
-                    } else if(tipo === 'expediente' || tipo === 'formatos') {
-                        ht += `<div style="font-size:0.9em; color:#666; margin-top:5px;">${resumen[usr].tickets.length} registros clínicos</div>`;
-                    }
-                    ht += `</div>`;
-                } 
-                document.getElementById('lista-agrupada').innerHTML=ht||'<p style="text-align:center; color:#888;">No hay registros en este periodo.</p>'; 
-            }).catch(e=>{document.getElementById('lista-agrupada').innerHTML='<p style="color:red; text-align:center;">Error al cargar datos.</p>';}); 
+                window.ultimoResumenAgrupado = { ingresoReal, totalDesc, totalDev, porMetodo, porUsuario, registros: filtrados };
+
+                let htmlUsers = Object.entries(porUsuario).map(([u, info]) => `
+                    <div class="tarjeta-info stock-ok" style="display:flex; justify-content:space-between; align-items:center;">
+                        <div><strong>👤 ${u}</strong><br><span style="font-size:0.85em; color:#6c757d;">${info.count} operaciones</span></div>
+                        <div style="font-size:1.3em; font-weight:bold; color:#198754;">$${info.total.toFixed(2)}</div>
+                    </div>`).join('');
+                listaDiv.innerHTML = htmlUsers || '<p style="text-align:center; color:#888;">Sin movimientos en este periodo.</p>';
+                return;
+            }
+
+            if(tipo === 'medicamentos') {
+                let conteo = {};
+                filtrados.forEach(v => {
+                    if(Number(v.totalCobrado || 0) < 0) return;
+                    (v.articulos || []).forEach(a => {
+                        let key = a.nombre || 'Desconocido';
+                        if(!conteo[key]) conteo[key] = { nombre: key, cantidad: 0, total: 0, tipo: a.tipo || '', unidad: a.unidad || '' };
+                        conteo[key].cantidad += Number(a.cantidad || 1);
+                        conteo[key].total += Number(a.total || 0);
+                    });
+                });
+                let arr = Object.values(conteo).sort((a, b) => b.total - a.total);
+                window.ultimoResumenMedicamentos = arr;
+
+                listaDiv.innerHTML = arr.map(m => `
+                    <div class="tarjeta-info stock-ok" style="display:flex; justify-content:space-between; align-items:center;">
+                        <div><strong>${m.tipo === 'Servicio Médico' ? '🩺' : '💊'} ${m.nombre}</strong><br><span style="font-size:0.85em; color:#6c757d;">Vendidos: ${Math.round(m.cantidad*100)/100} ${m.unidad}</span></div>
+                        <div style="font-size:1.2em; font-weight:bold; color:#0caeb9;">$${m.total.toFixed(2)}</div>
+                    </div>`).join('') || '<p style="text-align:center; color:#888;">No se registraron ventas de productos en este periodo.</p>';
+                return;
+            }
+
+            // Vista de Ventas, Formatos o Expediente
+            if(filtrados.length === 0) {
+                listaDiv.innerHTML = '<p style="text-align:center; color:#888;">No hay registros para mostrar.</p>';
+                return;
+            }
+
+            listaDiv.innerHTML = filtrados.map((item, idx) => {
+                if(item._origen === 'formato') {
+                    return `<div class="tarjeta-expediente">
+                        <div class="exp-header">
+                            <span class="exp-title">📄 ${item.formatoLegal} - ${item.paciente}</span>
+                            <span class="exp-date">${item.fechaTexto || ''}</span>
+                        </div>
+                        <div class="exp-meta"><span>Propietario: <strong>${item.dueno}</strong></span><span>Médico: ${item.doctor || ''}</span></div>
+                        <div class="exp-footer">
+                            <button class="btn-exp-action" onclick="window.reimprimirFormatoHistorial(${idx})">🖨️ Ver / Imprimir Formato</button>
+                        </div>
+                    </div>`;
+                } else {
+                    let esDev = Number(item.totalCobrado || 0) < 0;
+                    let listaArts = (item.articulos || []).map(a => `${a.cantidad}x ${a.nombre}`).join(', ');
+                    return `<div class="tarjeta-expediente ${esDev ? 'merma' : 'venta'}">
+                        <div class="exp-header">
+                            <span class="exp-title">${esDev ? '🔄 Reembolso' : '💰 Venta'} - ${item.paciente !== 'N/A' ? item.paciente : 'Público General'}</span>
+                            <span class="exp-date">${item.fechaTexto || ''}</span>
+                        </div>
+                        <div class="exp-meta"><span>Cliente: ${item.dueno}</span><span>Atendió: <strong>${item.atendio}</strong></span></div>
+                        <div class="exp-content">${listaArts}</div>
+                        <div class="exp-footer">
+                            <span>Pago: <strong>${item.metodoPago || 'Efectivo'}</strong></span>
+                            <span style="font-size:1.15em; font-weight:bold; color:${esDev ? '#dc3545' : '#198754'};">$${Number(item.totalCobrado || 0).toFixed(2)}</span>
+                            <button class="btn-exp-action" onclick="window.reimprimirTicketHistorial(${idx})">🖨️ Reimprimir Ticket</button>
+                        </div>
+                    </div>`;
+                }
+            }).join('');
+            window._listaFiltradaActual = filtrados;
+        };
+
+        window.reimprimirTicketHistorial = function(idx) {
+            let item = window._listaFiltradaActual?.[idx];
+            if(item) window.imprimirTicketBoucher(item);
+        };
+
+        window.reimprimirFormatoHistorial = function(idx) {
+            let item = window._listaFiltradaActual?.[idx];
+            if(!item) return;
+            let z = document.getElementById('zona-impresion');
+            if(z) z.innerHTML = window.construirHTMLFormatoLegal(item);
+            setTimeout(() => window.print(), 400);
         };
 
         window.exportarReporteExcel = function() {
-            if(!window.ultimoResumenMedicamentos) return alert("⏳ Espera a que los datos terminen de cargar.");
-            if(window.ultimoResumenMedicamentos.length === 0) return alert("⚠️ No hay datos de productos para exportar en este periodo.");
-            
-            let dataExport = [];
-            window.ultimoResumenMedicamentos.forEach(med => {
-                if(med.cantidad === 0 && med.total === 0) return; 
-                let row = {
-                    "Producto / Servicio": med.nombre,
-                    "Cantidad Vendida": Math.round(med.cantidad * 100) / 100,
-                    "Ingreso Neto Generado": "$" + med.total.toFixed(2)
-                };
-                
-                for(let doc in med.doctores) {
-                    if(med.doctores[doc] !== 0) {
-                        row[`Vendido por: ${doc} (Unidades)`] = Math.round(med.doctores[doc] * 100) / 100;
-                    }
-                }
-                dataExport.push(row);
-            });
+            if(typeof XLSX === 'undefined') return alert("⚠️ Librería Excel no disponible.");
+            let wb = XLSX.utils.book_new();
 
-            if(dataExport.length === 0) return alert("⚠️ No hay datos válidos para exportar.");
-
-            const wb = XLSX.utils.book_new();
-            const ws = XLSX.utils.json_to_sheet(dataExport);
-            
-            const colWidths = [{ wch: 40 }, { wch: 18 }, { wch: 22 }];
-            ws['!cols'] = colWidths;
-
-            XLSX.utils.book_append_sheet(wb, ws, "Reporte Productos");
-            
-            let periodoStr = window.filtroActivoAgrupado.toUpperCase();
-            if (periodoStr === 'MES-EXACTO') {
-                let val = document.getElementById('filtro-agrupado-mes-exacto')?.value;
-                periodoStr = val ? val : 'MES_ESPECIFICO';
+            if(window.tipoVistaAgrupada === 'medicamentos' && window.ultimoResumenMedicamentos) {
+                let ws = XLSX.utils.json_to_sheet(window.ultimoResumenMedicamentos.map(m => ({
+                    "Producto / Servicio": m.nombre,
+                    "Tipo": m.tipo,
+                    "Cantidad Vendida": m.cantidad,
+                    "Unidad": m.unidad,
+                    "Total Ingresado ($)": m.total
+                })));
+                XLSX.utils.book_append_sheet(wb, ws, "Productos Vendidos");
+                XLSX.writeFile(wb, `Reporte_Productos_VETGRU_${new Date().toISOString().slice(0,10)}.xlsx`);
+            } else if(window.tipoVistaAgrupada === 'caja' && window.ultimoResumenAgrupado.registros) {
+                let ws = XLSX.utils.json_to_sheet(window.ultimoResumenAgrupado.registros.map(r => ({
+                    "Fecha": r.fechaTexto,
+                    "Atendió": r.atendio,
+                    "Cliente": r.dueno,
+                    "Paciente": r.paciente,
+                    "Artículos": (r.articulos || []).map(a => `${a.cantidad}x ${a.nombre}`).join('; '),
+                    "Subtotal": r.subtotal,
+                    "Descuento": r.valorDescuento || 0,
+                    "Total Cobrado": r.totalCobrado,
+                    "Método Pago": r.metodoPago
+                })));
+                XLSX.utils.book_append_sheet(wb, ws, "Corte de Caja");
+                XLSX.writeFile(wb, `Corte_Caja_VETGRU_${new Date().toISOString().slice(0,10)}.xlsx`);
             }
-            
-            let fechaStr = new Date().toLocaleDateString('es-MX').replace(/\//g, '-');
-            let nombreArchivo = `Reporte_Productos_${periodoStr}_${fechaStr}.xlsx`;
-            
-            XLSX.writeFile(wb, nombreArchivo);
         };
-
-        window.abrirModalDesgloseUsuario = function(usr) {
-            if(!window.ultimoResumenAgrupado || !window.ultimoResumenAgrupado[usr]) return;
-            let data = window.ultimoResumenAgrupado[usr];
-            let html = `<h3 style="color:#0caeb9; margin-top:0;">👨‍⚕️ Cajero/Médico: ${usr}</h3><hr style="border-top:1px dashed #ccc; margin-bottom:15px;">`;
-            
-            if(data.tickets && data.tickets.length > 0) {
-                data.tickets.forEach(t => {
-                    let ts = t.timestamp || 0;
-                    if(t.tipoRegistro === 'hospitalizacion') {
-                        let authStr = t.formatoLegal || "Formato"; 
-                        html += `<div class="tarjeta-expediente hospital tarjeta-info-click" style="cursor:pointer; background:#fff; margin-bottom:8px; border-radius:10px; padding:12px; box-shadow:0 2px 4px rgba(0,0,0,0.03);" onclick="window.verSubDetalleTicket('${usr}', ${ts}, '${t.tipoRegistro}')">
-                            <div class="exp-header" style="margin-bottom:5px;"><span class="exp-title"><span class="badge-tipo" style="background:#e0f7fa; color:#0caeb9;">🏥 ${authStr}</span> ${t.paciente||''}</span></div>
-                            <div class="exp-meta" style="margin-bottom:0; font-size:0.85em;"><span>👤 Dueño: ${t.dueno||''}</span><span style="color:#888; float:right;">${t.fechaTexto.split(', ')[1] || t.fechaTexto}</span></div>
-                        </div>`;
-                    } else if (window.tipoVistaAgrupada !== 'formatos') {
-                        let isVenta = t.ventaMostrador;
-                        let desc = (Array.isArray(t.articulos)) ? t.articulos.map(a=>a.nombre).join(', ') : 'Venta Gral';
-                        let totalT = parseFloat(t.totalCobrado)||0;
-                        let isDev = totalT < 0 || (t.paciente && t.paciente.includes("REEMBOLSO"));
-                        let color = isDev ? '#dc3545' : '#198754';
-                        
-                        html += `<div class="tarjeta-expediente venta tarjeta-info-click" style="cursor:pointer; background:#fff; margin-bottom:8px; border-radius:10px; padding:12px; box-shadow:0 2px 4px rgba(0,0,0,0.03);" onclick="window.verSubDetalleTicket('${usr}', ${ts}, '${t.tipoRegistro}')">
-                            <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
-                                <span style="font-size:0.85em; font-weight:bold; color:#555;">${isDev ? '🔴 Reembolso' : (isVenta ? '👤 Mostrador' : '👤 '+(t.paciente||'General'))}</span>
-                                <strong style="color:${color};">$${totalT.toFixed(2)}</strong>
-                            </div>
-                            <div style="font-size:0.8em; color:#666; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">🛒 ${desc}</div>
-                            <div style="font-size:0.8em; color:#999; text-align:right; margin-top:3px;">${t.fechaTexto.split(', ')[1] || t.fechaTexto}</div>
-                        </div>`;
-                    }
-                });
-            } else {
-                html += `<p style="text-align:center; color:#888;">No hay tickets registrados.</p>`;
-            }
-            
-            document.getElementById('titulo-modal-detalle').innerText = `Desglose de Registros`;
-            document.getElementById('cuerpo-modal-detalle').innerHTML = html;
-            document.getElementById('modal-ver-detalle').classList.remove('oculto');
-        };
-
-        window.verSubDetalleTicket = function(usr, ts, tipo) {
-            let dataArr = window.ultimoResumenAgrupado[usr].tickets;
-            let d = dataArr.find(x => (x.timestamp||0) == ts && x.tipoRegistro == tipo);
-            if(!d) return;
-            
-            let ht = `<div style="background:#fff; padding:10px; border-radius:12px;">`;
-            if(d.tipoRegistro === 'hospitalizacion') {
-                ht += `<h3 style="color:#0caeb9; margin-top:0; border-bottom:1px dashed #ccc; padding-bottom:10px;">🏥 ${d.formatoLegal || 'Formato Legal'}</h3>`;
-                
-                if (window.tipoVistaAgrupada === 'formatos') {
-                    ht += `<div style="font-size:0.95em; color:#333; line-height: 1.6; margin-bottom:15px; padding:10px; background:#f8f9fa; border-radius:8px;">
-                                <strong>Paciente:</strong> ${d.paciente||'N/A'} (Raza: ${d.raza||'N/A'}, Sexo: ${d.sexo||'N/A'}, Edad: ${d.edad||'N/A'}, Peso: ${d.peso||'N/A'} kg)<br>
-                                <strong>Dueño:</strong> ${d.dueno||'N/A'} - <strong>Tel:</strong> ${d.telefono||'N/A'}<br>
-                                <strong>Médico Atendió:</strong> ${d.doctor||'N/A'}<br><hr style="border-top:1px solid #ddd; margin:8px 0;">`;
-                    if(d.formatoLegal === "AUTORIZACIÓN HOSPITALARIA"){
-                        ht += `<strong>Manejo Médico:</strong> ${d.manejoMedico||'N/A'}<br>`;
-                    } else if(d.formatoLegal === "CONTRATO DE PENSIÓN"){
-                        ht += `<strong>Entrada:</strong> ${d.penEntrada||'N/A'} | <strong>Salida:</strong> ${d.penSalida||'N/A'}<br>
-                               <strong>Alimento:</strong> ${d.penMarca||'N/A'} (${d.penHorario||'N/A'}) - ${d.penCantidad||'N/A'}<br>
-                               <strong>Cuidados:</strong> ${d.penCuidados||'N/A'}<br>`;
-                    } else if(d.formatoLegal === "ALTA VOLUNTARIA"){
-                        ht += `<strong>Motivo:</strong> ${d.altaMotivo||'N/A'}<br>
-                               <strong>Dx Ingreso:</strong> ${d.altaDxIn||'N/A'} | <strong>Dx Egreso:</strong> ${d.altaDxOut||'N/A'}<br>`;
-                    } else if(d.formatoLegal === "AUTORIZACIÓN DE PROCEDIMIENTO ANESTÉSICO Y QUIRÚRGICO"){
-                        ht += `<strong>Procedimientos:</strong> Anestésico [${d.anesProcA}] | Quirúrgico [${d.anesProcQ}]<br>
-                               <strong>Domicilio:</strong> ${d.anesCalle||'*'} #${d.anesNumero||'*'} Col. ${d.anesColonia||'*'}<br>`;
-                    } else if(d.formatoLegal === "ALTA MÉDICA"){
-                        let fEgreso = d.altaMedFecha && d.altaMedFecha !== '*' ? d.altaMedFecha : d.fechaTexto.split(',')[0];
-                        ht += `<strong>Fecha Egreso Médico:</strong> ${fEgreso}<br>`;
-                    }
-                    ht += `</div>`;
-                } else {
-                    ht += `<p style="margin:5px 0; font-size:0.9em;"><strong>Paciente:</strong> ${d.paciente||'N/A'}</p><p style="margin:5px 0; font-size:0.9em;"><strong>Dueño:</strong> ${d.dueno||'N/A'}</p><p style="margin:5px 0; font-size:0.9em;"><strong>Dr:</strong> ${d.doctor||''}</p>`;
-                }
-                
-                ht += `<p style="margin:5px 0; font-size:0.85em; color:#666;"><strong>Fecha:</strong> ${d.fechaTexto}</p>`;
-                ht += `<button class="btn btn-guardar-azul" style="margin-top:20px; font-size:1em; padding:12px;" onclick="window.reimprimirDesdeExpediente(${d.timestamp||0}, '${d.tipoRegistro}', 'hoja')">🖨️ Reimprimir Formato</button>`;
-            } else {
-                let isDev = (parseFloat(d.totalCobrado)||0) < 0 || (d.paciente && d.paciente.includes("REEMBOLSO"));
-                ht += `<h3 style="color:${isDev?'#dc3545':'#198754'}; margin-top:0; border-bottom:1px dashed #ccc; padding-bottom:10px; text-align:center;">${isDev?'🔴 TICKET REEMBOLSO':'💰 TICKET DE VENTA'}</h3>`;
-                ht += `<p style="margin:5px 0; font-size:0.9em;"><strong>Atendió:</strong> ${d.atendio||''}</p><p style="margin:5px 0; font-size:0.9em;"><strong>Cliente:</strong> ${d.ventaMostrador ? 'Mostrador' : (d.dueno||'')}</p><p style="margin:5px 0; font-size:0.9em;"><strong>Fecha:</strong> ${d.fechaTexto}</p>`;
-                ht += `<strong style="display:block; margin-top:15px; font-size:0.9em;">Artículos:</strong><ul style="padding-left:20px; margin-top:5px; margin-bottom:15px; font-size:0.85em; background:#f8f9fa; padding:10px 10px 10px 30px; border-radius:8px;">`;
-                if(Array.isArray(d.articulos)) { 
-                    d.articulos.forEach(a => { 
-                        ht += `<li>${a.cantidad||1} ${a.unidad||'u'} x ${a.nombre} <br><span style="color:#666; font-size:0.9em;">$${Number(a.precio||0).toFixed(2)} c/u</span> ➔ <span style="color:#198754; font-weight:bold;">Total: $${Number(a.total||0).toFixed(2)}</span></li>`; 
-                    }); 
-                } else { ht += `<li>Venta general</li>`; }
-                ht += `</ul>`;
-                ht += `<strong style="font-size:0.9em;">Pagos:</strong><ul style="padding-left:20px; margin-top:5px; margin-bottom:15px; font-size:0.85em;">`;
-                if(d.pagos && d.pagos.length>0) { d.pagos.forEach(p => { ht += `<li>💳 ${p.metodo}: <strong>$${Number(p.monto||0).toFixed(2)}</strong></li>`; }); } else { ht += `<li>💳 ${d.metodoPago||'Efectivo'}: <strong>$${Number(d.totalCobrado||0).toFixed(2)}</strong></li>`; }
-                ht += `</ul>`;
-                if((parseFloat(d.valorDescuento)||0) > 0) { ht += `<p style="text-align:right; color:#dc3545; margin:5px 0; font-size:0.9em;">Descuento: -$${Number(d.valorDescuento||0).toFixed(2)}</p>`; }
-                ht += `<h2 style="text-align:right; color:${isDev?'#dc3545':'#198754'}; margin-bottom:0; font-size:1.4em; border-top:1px dashed #ccc; padding-top:10px;">Total: $${Number(d.totalCobrado||0).toFixed(2)}</h2>`;
-                ht += `<button class="btn btn-guardar" style="margin-top:20px; font-size:1em; padding:12px;" onclick="window.reimprimirDesdeExpediente(${d.timestamp||0}, '${d.tipoRegistro}', 'ticket')">🖨️ Reimprimir Ticket</button>`;
-            }
-            ht += `</div>`;
-            
-            document.getElementById('cuerpo-modal-sub-detalle').innerHTML = ht;
-            document.getElementById('modal-sub-detalle').classList.remove('oculto');
-        };
-
-        window.reimprimirDesdeExpediente = function(ts, tipo, formato) { 
-            let d = null;
-            for(let usr in window.ultimoResumenAgrupado) {
-                let temp = window.ultimoResumenAgrupado[usr].tickets.find(x => (x.timestamp||0) == ts && x.tipoRegistro == tipo);
-                if(temp) { d = temp; break; }
-            }
-            if(d) { 
-                if(formato === 'hoja') window.generarHojasLegalesDinamicas(d, false); 
-                else window.imprimirTicketBoucher(d); 
-            } 
-        };
-        // ================== 20.- JS: INVENTARIO, AUTOCOMPLETADO Y SISTEMAS ================== 
+     // ================== 20.- JS: INVENTARIO, AUTOCOMPLETADO Y SISTEMAS ================== 
         window.cargarSugerenciasInventario = function() {
             window.db.collection("Inventario").get().then(snap => {
                 inventarioGlobal = [];
@@ -2194,7 +2122,7 @@
 
             drop.innerHTML = filtrados.slice(0, 30).map((item, idx) => {
                 let esServ = item.tipoArticulo === 'Servicio Médico';
-                let stockTxt = esServ ? '<span style="color:#198754; font-size:0.8em;">Servicio</span>' : `<span style="color:${parseFloat(item.cantidad) <= (parseFloat(item.minimo)||5) ? '#dc3545' : '#6c757d'}; font-size:0.8em;">Stock: ${item.cantidad} ${item.unidad||''}</span>`;
+                let stockTxt = esServ ? '<span style="color:#198754; font-size:0.85em;">Servicio</span>' : `<span style="color:${parseFloat(item.cantidad) <= (parseFloat(item.minimo)||5) ? '#dc3545' : '#6c757d'}; font-size:0.85em;">Stock: ${item.cantidad} ${item.unidad||''}</span>`;
                 return `<div class="sugerencia-item" data-idx="${idx}">
                     <div><span class="sugerencia-icon">${esServ ? '🩺' : '💊'}</span><strong>${item.medicamento}</strong><br>${stockTxt}</div>
                     <strong style="color:#0caeb9;">$${Number(item.precioVenta || 0).toFixed(2)}</strong>
@@ -2298,17 +2226,17 @@
                 let nomEscapado = String(d.medicamento).replace(/'/g, "\\'");
 
                 return `<div class="tarjeta-info ${bajo ? 'stock-alerta' : 'stock-ok'}">
-                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;">
+                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
                         <div>
-                            <strong style="font-size:1.1em; color:#212529;">${esServ ? '🩺' : '💊'} ${d.medicamento}</strong>
-                            ${d.presentacion ? `<span style="font-size:0.85em; color:#6c757d;"> (${d.presentacion})</span>` : ''}
-                            <div style="font-size:0.88em; color:#495057; margin-top:4px;">
+                            <strong style="font-size:1.15em; color:#212529;">${esServ ? '🩺' : '💊'} ${d.medicamento}</strong>
+                            ${d.presentacion ? `<span style="font-size:0.9em; color:#6c757d;"> (${d.presentacion})</span>` : ''}
+                            <div style="font-size:0.95em; color:#495057; margin-top:6px;">
                                 Precio: <strong style="color:#198754;">$${Number(d.precioVenta || 0).toFixed(2)}</strong>
                                 ${esServ ? ' | <span style="color:#0caeb9; font-weight:bold;">Servicio (Sin límite de stock)</span>' : ` | Existencia: <strong style="color:${bajo ? '#dc3545' : '#212529'};">${cant} ${d.unidad || ''}</strong> (Mín: ${min})`}
                             </div>
-                            ${d.descripcion ? `<div style="font-size:0.82em; color:#6c757d; margin-top:3px;">📝 ${d.descripcion}</div>` : ''}
+                            ${d.descripcion ? `<div style="font-size:0.88em; color:#6c757d; margin-top:4px;">📝 ${d.descripcion}</div>` : ''}
                         </div>
-                        ${puedeEditar ? `<div style="display:flex; gap:6px;">
+                        ${puedeEditar ? `<div style="display:flex; gap:8px;">
                             <button class="btn-exp-action" onclick="window.editarProducto('${idEscapado}')">✏️ Editar</button>
                             <button class="btn-borrar-historial" onclick="window.confirmarEliminarInventario('${idEscapado}', '${nomEscapado}')">🗑️ Eliminar</button>
                         </div>` : ''}
@@ -2747,8 +2675,8 @@
                     let u = doc.data();
                     let pin = doc.id;
                     ht += `<div class="tarjeta-info" style="display:flex; justify-content:space-between; align-items:center;">
-                        <div><strong>${u.nombre}</strong> <span class="badge-tipo badge-alta">${u.rol}</span><br><span style="font-size:0.85em; color:#6c757d;">PIN: ****</span></div>
-                        ${pin !== '2306' ? `<button class="btn-borrar-historial" onclick="window.eliminarUsuario('${pin}', '${u.nombre}')">🗑️ Eliminar</button>` : '<span style="font-size:0.8em; color:#0caeb9; font-weight:bold;">Admin Maestro</span>'}
+                        <div><strong>${u.nombre}</strong> <span class="badge-tipo badge-alta">${u.rol}</span><br><span style="font-size:0.9em; color:#6c757d;">PIN: ****</span></div>
+                        ${pin !== '2306' ? `<button class="btn-borrar-historial" onclick="window.eliminarUsuario('${pin}', '${u.nombre}')">🗑️ Eliminar</button>` : '<span style="font-size:0.9em; color:#0caeb9; font-weight:bold;">Admin Maestro</span>'}
                     </div>`;
                 });
                 cont.innerHTML = ht;
@@ -2870,5 +2798,4 @@
         };
     </script>
 </body>
-</html>
-        
+</html>   
